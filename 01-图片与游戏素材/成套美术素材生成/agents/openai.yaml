@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assetelier"
+  short_description: "Plan, generate, and verify game art assets"
+  default_prompt: "Use $assetelier to create and integrate art assets for this project."

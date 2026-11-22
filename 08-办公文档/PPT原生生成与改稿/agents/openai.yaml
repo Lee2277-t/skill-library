@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 原生生成与改稿"
+  short_description: "用完整 PPT Master 包生成原生可编辑幻灯片、复用模板、定向改稿并核对交付"
+  default_prompt: "使用 $ppt-master 完成本次相关任务，核对项目范围、已有授权与环境依赖，提供实际验证证据。"

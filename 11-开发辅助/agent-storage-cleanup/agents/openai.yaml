@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Storage Cleanup"
+  short_description: "Safely audit and clean Codex and Windows storage"
+  default_prompt: "Use $agent-storage-cleanup to audit Codex and Windows storage, then propose only safe cleanup candidates."

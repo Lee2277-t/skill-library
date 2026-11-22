@@ -1,0 +1,8 @@
+{
+  "SKILL.md": "e6b900b0086237025f730d6ecce0d657ec6dc697af6c602a86d9752e951e8f11",
+  "agents/openai.yaml": "4dc002969cae25a1094c6461be7463e3062835055e7b0d9d1b8adda3bf678a82",
+  "LICENSE": "032379a223e60325bc45b4e8368ad965d690a961605a4245926d69796cd8e8a7",
+  "LICENSE.mattpocock": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+  "upstream_path": "skills/pondering/grill",
+  "upstream_commit": "b7bb3ee09f502ffd68cee984b8344b2af3b616e6"
+}
