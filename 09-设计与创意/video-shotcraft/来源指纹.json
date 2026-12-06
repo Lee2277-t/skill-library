@@ -1,0 +1,14 @@
+{
+  "skill": "video-shotcraft",
+  "upstream": "https://github.com/Vincentwei1021/video-shotcraft",
+  "upstream_commit": "4f563b92a0faa6d401ed67249c369609cc304c60",
+  "commit_time": "2026-12-05T14:35:03Z",
+  "fetched_at": "2026-12-06T22:40:00+08:00",
+  "license": "Apache-2.0",
+  "file_count": 1227,
+  "total_bytes": 55292305,
+  "SKILL.md": "9e6b2d68f50cae3d5405178d35d2bd305ee2045691fa726b63bae3ab8bb62e6b",
+  "manifest_sha256": "61bb20e033a3766210afe8a3d56a3fc75b9c480dc9de63eb4bca5a1d707d57d0",
+  "manifest_formula": "sha256 of 'relpath:sha256(file)' lines sorted by relpath",
+  "verified": "落盘后逐文件比对 1227/1227 哈希一致（missing=0 extra=0 mismatched=0）"
+}

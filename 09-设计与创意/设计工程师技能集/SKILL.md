@@ -36,7 +36,7 @@ when-not-to-use: 不整套通读（超上下文）；去AI味、成套审美方�
 
 1. 一门一门来：先读那门的 `SKILL.md`，它再指向同目录的细节文件（如 `contrast.md`、`wrapping-and-punctuation.md`）。
 2. `break`、`state-machine`、`variant` 会生成临时页面，需要能起本地服务和开浏览器的环境；本库没有为它们准备脚本，按技能正文用宿主已有工具执行。
-3. 每个技能目录下的 `agents/openai.yaml` 是上游给 Codex 的元数据，Qoder 里忽略即可。
+3. 各子技能目录分别附有上游的 Codex 元数据，例如 [better-ui 的 openai.yaml](skills/better-ui/agents/openai.yaml)，Qoder 里忽略即可。
 
 ## 和库里相邻技能的分工
 

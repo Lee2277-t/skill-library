@@ -4,7 +4,7 @@
 
 新增（2026-10-26）：[13-外部开源资源](13-外部开源资源/README.md)，四批去重后共 34 个 GitHub 资源，附中文使用卡、接入前提及统一调用入口。以实用工具开发为主时先看 [选用指南](13-外部开源资源/实用工具开发选用指南.md)，另备 [热门技能观察](13-外部开源资源/热门技能观察-2026-10-26.md)。外部待接入资源不计入下面原有 57 个技能的统计；可筛选清单见 [外部资源总表](13-外部开源资源/资源总表.csv)。
 
-整理日期：2026-11-07　　共 **90** 个技能（按各目录根 `SKILL.md` 实测统计；另有一个外部资源入口 `13-外部开源资源/external-project-toolkit` 不计入此数），**13** 个用途分类，另有 **34** 项外部资源使用卡。
+整理日期：2026-12-06　　共 **106** 个技能（`技能总表.csv` 行数；目录实测 107 个根 `SKILL.md`，多出的 `13-外部开源资源/external-project-toolkit` 是资源选择入口，不计入），**13** 个用途分类，另有 **34** 项外部资源使用卡。
 
 新增（2026-11-02，按用户给的十项榜单收录）：技能形态的 8 项已整包落盘并逐文件与上游 blob 哈希比对一致——[Hallmark 页面设计](09-设计与创意/Hallmark%20页面设计/SKILL.md)（183 个上游文件，50 套主题＋sloplint 检查器）、[安全审计六步法](11-开发辅助/安全审计六步法/SKILL.md)（Cloudflare，20 个文件）、[Claude SEO 全站审计](10-网站与部署/Claude%20SEO%20全站审计/SKILL.md)（26 子技能＋19 agent，253 个文件）、[Impeccable 界面打磨](09-设计与创意/Impeccable%20界面打磨/SKILL.md)（58 个文件、24 个命令定义）、[Superpowers 开发流程](00-通用技能/Superpowers%20开发流程/SKILL.md)（15 个子技能、84 个文件）、[Karpathy 编码四原则](00-通用技能/Karpathy%20编码四原则/SKILL.md)、[设计工程师技能集](09-设计与创意/设计工程师技能集/SKILL.md)（14 门、94 个文件）、[Taste 网页美术方向](09-设计与创意/Taste%20网页美术方向/SKILL.md)（39 个文件＋库内实测计数）。三个多技能合集各写了本库自己的中文选路 `SKILL.md`，上游原文一字未改。首次使用会卡住的地方都写进各目录的 `_来源.md`：claude-seo 要先 `setup` 建 venv，Impeccable 缺引擎二进制，截图／渲染类脚本要真浏览器——这些都未擅自安装或执行。
 另两项不是 skill 形态（没有可被本库调用的 `SKILL.md`），按外部资源约定只写使用卡：[第四批01 t3code](13-外部开源资源/external-project-toolkit/references/B-专项按需/B4-01-t3code.md) 与 [第四批02 TradingAgents](13-外部开源资源/external-project-toolkit/references/C-条件成熟再用/B4-02-tradingagents.md)。
@@ -12,6 +12,10 @@
 
 
 新增（2026-11-07，同步 nagi-studio/skills）：上游 `main` 已到 `b7bb3ee09f502ffd68cee984b8344b2af3b616e6`，比 2026-10-31 的快照新增技能 `rookie/tidy`、5 张视频封面，`README.md`／`README.en.md`／`.claude-plugin/plugin.json` 有改动，原有 4 个技能的正文与 `agents/openai.yaml` 一字未变。本次新增 [项目大扫除](11-开发辅助/项目大扫除/SKILL.md)（`tidy`）、[技术选型比较](11-开发辅助/技术选型比较/SKILL.md)（`architect`）、[追问拷打](00-通用技能/追问拷打/SKILL.md)（`grill`，中文 5 档强度版），并复核 [证明式验收](00-通用技能/prove-it/SKILL.md) 与 [去网页AI味](09-设计与创意/去网页AI味/SKILL.md) 仍与上游一致。三个新条目保留上游原文、`agents/openai.yaml` 与 MIT 许可证，各附 `_来源.md` 和 `来源指纹.json`；只做资料库收录，未安装到任何宿主的全局目录。上游快照、逐文件指纹与差异见 [_整理记录/2026-11-07-nagi-skills](_整理记录/2026-11-07-nagi-skills/同步报告.md)。
+
+新增（2026-12-06，补登记 15 项）：全库核对发现 2026-11 下旬由其他会话新增的 15 个技能目录一直没有进 [`技能总表.csv`](技能总表.csv)——[自主分派任务](00-通用技能/auto-dispatch/SKILL.md)、[Codex 状态栏](00-通用技能/create-statusline/SKILL.md)、[交给外部 agent](00-通用技能/delegate-to-external-agent/SKILL.md)、[交付前伪阻断自检](08-办公文档/delivery-no-pseudoblock/SKILL.md)、[横向翻页网页 PPT](08-办公文档/guizang-ppt-skill/SKILL.md)、[大白话改写](08-办公文档/plain-language/SKILL.md)、[清晰化改写](08-办公文档/plain-language-rewrite/SKILL.md)、[明日方舟封面字标](09-设计与创意/arknights-cover-type/SKILL.md)、[双语歌词字幕](09-设计与创意/cover-mv-subtitles/SKILL.md)、[角色 MV 导演](09-设计与创意/jian-character-mv-director/SKILL.md)、[音乐 MV 全流程](09-设计与创意/music-mv/SKILL.md)、[网页字体子集化](10-网站与部署/网页字体子集化/SKILL.md)、[agent 存储清理](11-开发辅助/agent-storage-cleanup/SKILL.md)、[capsule-cinema](13-外部开源资源/capsule-cinema/SKILL.md)、[rea-video](13-外部开源资源/rea-video/SKILL.md)。用途说明按各自 `SKILL.md` 摘要补写，标为「补登记（摘要）」，未逐项复核；这些目录内没有 `_来源.md`，上游来源待补。
+
+新增（2026-12-06，安装 video-shotcraft）：[产品宣传片制作](09-设计与创意/video-shotcraft/SKILL.md)（`video-shotcraft`，Apache-2.0）整包收录——1227 个文件 / 52.7 MB，含 124 张镜头配方卡、150 个动效样片、Ink Press 模板工程、动效工作台、Freesound 选音工具与剪映导出说明。逐文件哈希与上游 `main@4f563b92` 一致，已跑 `kb.ps1 index`。首次真跑需 Node + Remotion、ffmpeg 与无头浏览器；本次只落盘、未执行 `npm install`、未渲染验证，细节见其 `_来源.md`。
 
 新增（2026-10-28）：[角色精灵生成](01-图片与游戏素材/角色精灵生成/SKILL.md) 与 [成套美术素材生成](01-图片与游戏素材/成套美术素材生成/SKILL.md)，保留上游原文、完整脚本／参考和许可证；仅收录资料库，未全局启用。另收 [AI看视频](00-通用技能/AI看视频/SKILL.md)，通过关键帧与转录理解本地或网络视频。
 
@@ -60,7 +64,7 @@
 
 | 分类 | 数量 | 主要用途 |
 |---|---|---|
-| [00-通用技能](#00-通用技能) | 19 | 证据验收、代码审查、模块验证、技能管理、追问与交接、视频理解、浏览器与图表 |
+| [00-通用技能](#00-通用技能) | 22 | 证据验收、代码审查、模块验证、技能管理、追问与交接、视频理解、浏览器与图表 |
 | [01-图片与游戏素材](#01-图片与游戏素材) | 7 | 去水印、成套背景、图标切分、透明底、AI 出图 |
 | [02-微信小程序](#02-微信小程序) | 4 | 资源瘦身、隐私线索、静默失败、项目勘察 |
 | [03-桌面应用与桌宠](#03-桌面应用与桌宠) | 5 | 桌宠形象、Electron 最小版/质检/环境搭建、陪伴记忆 |
@@ -68,12 +72,12 @@
 | [05-Windows桌面工具](#05-Windows桌面工具) | 2 | tkinter 成品化、无头端到端测试 |
 | [06-翻译与双语文档](#06-翻译与双语文档) | 4 | 免费翻译通道、离线 MT、语言路由、双语排版 |
 | [07-游戏开发](#07-游戏开发) | 1 | 从设计到发布/运营的游戏全流程 |
-| [08-办公文档](#08-办公文档) | 8 | 本地 Office 路由/编辑、Word、Excel、PPT、PDF、模板 |
-| [09-设计与创意](#09-设计与创意) | 13 | 设计分派、Miora 创作、交互式画布、PV 角色替换、界面去 AI 味、Hallmark/Taste/Impeccable |
-| [10-网站与部署](#10-网站与部署) | 5 | 建站、上线、站点管理、站点 AI 助手、SEO 审计 |
-| [11-开发辅助](#11-开发辅助) | 7 | Qoder 技能编辑排错、电脑操作、OpenAI 文档、发布前审计、安全审计、技术选型、项目大扫除 |
+| [08-办公文档](#08-办公文档) | 12 | 本地 Office 路由/编辑、Word、Excel、PPT、PDF、模板 |
+| [09-设计与创意](#09-设计与创意) | 18 | 设计分派、Miora 创作、交互式画布、PV 角色替换、界面去 AI 味、Hallmark/Taste/Impeccable、产品宣传片 |
+| [10-网站与部署](#10-网站与部署) | 6 | 建站、上线、站点管理、站点 AI 助手、SEO 审计 |
+| [11-开发辅助](#11-开发辅助) | 8 | Qoder 技能编辑排错、电脑操作、OpenAI 文档、发布前审计、安全审计、技术选型、项目大扫除 |
 | [12-平台集成](#12-平台集成) | 9 | 企业微信、Qoder 协作/帮助/QMind/RepoWiki、扩展、桌宠、Token 统计 |
-| [13-外部开源资源](13-外部开源资源/README.md) | 1 | 34 项外部资源的使用卡与本地选择入口（不计入技能总数） |
+| [13-外部开源资源](13-外部开源资源/README.md) | 3 | capsule-cinema、rea-video 两个技能，加 34 项外部资源使用卡与本地选择入口 |
 
 ## 详细清单
 
@@ -182,6 +186,7 @@
 | **交互式可视化画布** | `canvas` | Qoder · 内置 | — | 要在对话里或独立 Canvas 里做交互式可视化、仪表盘、报告或可编辑视觉产物时。 |
 | **PV角色替换** | `codex-pv-character-replacement` | GitHub · CXP-2024 | — | 保留原片画风、分镜和动作，完成动漫 PV 角色替换、H3 连续接片、接缝修复和成片核验时。需要图像生成能力与兼容的 H3 后端。 |
 | **去网页AI味** | `de-slop` | GitHub · nagi-studio | — | 页面已有雏形但看起来像 AI 生成，或准备交差前需要按截图逐条做减法时。先读 `DESIGN.md`，只删和改，改完附前后对比截图。 |
+| **产品宣传片制作（video-shotcraft）** | `video-shotcraft` | GitHub · Vincentwei1021 | — | 用真实页面截图＋Remotion 代码动画做电影感产品片：抓页面、按 124 张镜头卡排分镜、卡点剪辑与声音设计、逐帧验收导出 MP4，可导出剪映工程。不是视频生成模型；需 Node/Remotion/ffmpeg。 |
 
 ### 10-网站与部署
 

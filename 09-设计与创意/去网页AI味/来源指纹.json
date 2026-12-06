@@ -1,7 +1,9 @@
 {
-  "SKILL.md": "3f7325554ffcac2b2be303edb02b049902554a68ba3d11e2af9487132a5502cc",
+  "SKILL.md": "08bb8cc18abbe1866c1910def2c9a4e14026987adf120f798e656a83ac6d3566",
   "agents/openai.yaml": "5f936b93f8b2c6c126f396d65d4413a4b790f82daa36e7296a43bf8abba3071a",
   "LICENSE": "032379a223e60325bc45b4e8368ad965d690a961605a4245926d69796cd8e8a7",
   "upstream_path": "skills/rookie/de-slop",
-  "upstream_commit": "b7bb3ee09f502ffd68cee984b8344b2af3b616e6"
+  "upstream_commit": "b7bb3ee09f502ffd68cee984b8344b2af3b616e6",
+  "SKILL.md.upstream": "3f7325554ffcac2b2be303edb02b049902554a68ba3d11e2af9487132a5502cc",
+  "local_edit": "2026-11-22 本地在 frontmatter 追加 when-not-to-use 行（正文未改），哈希以本地为准"
 }

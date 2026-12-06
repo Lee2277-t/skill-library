@@ -84,7 +84,7 @@ Orchestrator 有调度子 Agent 的权限，**按"能力组合"工作，而非�
 3. **"重写"** 是创作动词 → `full_pipeline`（S1 起，本 skill 承接）。
 4. 多信号冲突时，按"创作动词 > 抽象排版 > 具体修改/润色"取第一个命中；`expert_id` 仅作辅助信号，不改变入口。
 
-> 📌 **美化家族内部（都进 S2 formatter，产物恒 html）的两种内容来源**，由 formatter 内部自行处理（见 `agents/doc-formatter.md §3 路由分发`），编排层只管把内容传进去（**本 skill 承接的两条链均不接受参考版式 docx**）：
+> 📌 **美化家族内部（都进 S2 formatter，产物恒 html）的两种内容来源**，由 formatter 内部自行处理（见 [doc-formatter.md](../../agents/doc-formatter.md) 的「§3 路由分发」），编排层只管把内容传进去（**本 skill 承接的两条链均不接受参考版式 docx**）：
 > - ①`full_pipeline`：承接 S1 的 `md` → html-template；
 > - ②`beautify_only`（单文档A"整篇美化"）→ formatter 提取 A 内容 → html-template。
 
@@ -107,11 +107,11 @@ Stage 0 识别到用户意图属"在既有 .docx 上改动/润色"时，**本 sk
 1. **美化家族的内容填参**（`full_pipeline` / `beautify_only`，**两条链均不接受参考版式 docx**）：
    - `full_pipeline`：内容来源 = S1 产出的 `md`；风格由 formatter 内部按内容体裁自行决定。
    - `beautify_only`（单文档"整篇美化"）：内容来源 = 用户提供的那份文档，作**内容来源**填 doc-formatter 的 `content_doc_path`；风格由 formatter 内部按内容体裁自行决定。
-   - ⚠️ 若用户提交"要带一份参考版式 docx"的诉求，本 skill 不承接此参考文档路径——formatter 层面不会接收此字段，编排层不要往下传。具体内容字段名与内部路线见 `agents/doc-formatter.md`，编排层不复述。
+   - ⚠️ 若用户提交"要带一份参考版式 docx"的诉求，本 skill 不承接此参考文档路径——formatter 层面不会接收此字段，编排层不要往下传。具体内容字段名与内部路线见 [doc-formatter.md](../../agents/doc-formatter.md)，编排层不复述。
 2. **S2 → S3 衔接（美化家族，恒 html）**：doc-formatter 输出 `formatted_output_path`（.html）→ 映射为 S3 的 `html_output_path` + `convert_options`，派发到 **doc-converter** 走 HTML→DOCX 转换；**`output_docx_path` 已在 Stage 0 写入 pipeline-state.yaml，派发时无需重复传参，doc-converter 启动时自读**。**formatter 输出恒为 `output_format: html`。**
 3. **S2 的 `intermediate_dir` 填参**：派发 doc-formatter 时必须传入 `intermediate_dir = <workspace>/output/<request_id>/stage2/intermediate/`（绝对路径），并**先建好该目录**。formatter 会往里写内部调用底层 skill 的中间产物（黑盒，编排层不关心具体结构）；不传该字段 → formatter 无法调 format-extract → `beautify_only` 直接失败。
-4. **S3 交付出口**：doc-converter 完成后强制 `present_files` 打开 .docx 预览（内部硬约束，见 `agents/doc-converter.md`），声明 `[Stage 3 转换完成]`、将 `stage_3.status` 置 `completed`，本 skill 调用结束（后续编辑处理见 §承接边界与出口）。
-5. **最终 .docx 路径（Stage 0 写入 `pipeline-state.yaml`）**：调用 `scripts/wb/local/resolve_output_docx_path.py`（见 `references/pipeline-state-protocol.md §输出路径规范`），将返回的 `output_docx_path` / `output_docx_user_specified` 写入 yaml。
+4. **S3 交付出口**：doc-converter 完成后强制 `present_files` 打开 .docx 预览（内部硬约束，见 [doc-converter.md](../../agents/doc-converter.md)），声明 `[Stage 3 转换完成]`、将 `stage_3.status` 置 `completed`，本 skill 调用结束（后续编辑处理见 §承接边界与出口）。
+5. **最终 .docx 路径（Stage 0 写入 `pipeline-state.yaml`）**：在插件根目录调用 [resolve_output_docx_path.py](../../scripts/wb/local/resolve_output_docx_path.py)（见 `references/pipeline-state-protocol.md §输出路径规范`），将返回的 `output_docx_path` / `output_docx_user_specified` 写入 yaml。
    - 用户指令显式给出路径 → `--user-path "<路径>"`
    - 用户未指定 → `--filename "<主题>.docx"`（文件名根据主题决定）+ `--request-id <request_id>`
 

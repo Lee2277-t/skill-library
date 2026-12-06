@@ -13,3 +13,11 @@ desktop.ini
 # 编辑器的临时/本地配置
 .vscode/
 .idea/
+
+# 外部仓库是 junction（指向 D:\workspace 下的活仓库，含 .venv/node_modules），不入库
+13-外部开源资源/capsule-cinema/
+13-外部开源资源/rea-video/
+
+# Python 缓存
+__pycache__/
+*.pyc

@@ -1,5 +1,7 @@
 {
   "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-  "SKILL.md": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
-  "agents/openai.yaml": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+  "SKILL.md": "e4a15d05b5cb4d50605f5b1d5d43725171eb660de4eae52cc42643f87a7363d3",
+  "agents/openai.yaml": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+  "SKILL.md.upstream": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
+  "local_edit": "2026-11-22 本地在 frontmatter 追加 when-not-to-use 行（正文未改），哈希以本地为准"
 }

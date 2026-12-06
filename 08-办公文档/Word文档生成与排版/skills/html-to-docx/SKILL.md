@@ -63,7 +63,7 @@ bash <plugin_root>/scripts/wb/local/setup.sh
 bash <plugin_root>/scripts/wb/local/setup-html-to-docx.sh
 ```
 
-> 说明：环境安装脚本位于 plugin 根的 `scripts/wb/local/setup-html-to-docx.sh`（workbuddy 本地通道专属）。
+> 说明：环境安装脚本位于 plugin 根的 [setup-html-to-docx.sh](../../scripts/wb/local/setup-html-to-docx.sh)（workbuddy 本地通道专属）。
 
 脚本输出末尾会打印 `Python runner: <venv>/bin/python`，可直接 `export HTML_TO_DOCX_PY=<那个路径>` 供后续调用。
 

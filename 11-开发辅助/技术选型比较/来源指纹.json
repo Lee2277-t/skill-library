@@ -1,7 +1,9 @@
 {
-  "SKILL.md": "7f3fd2d8d253009019defcb3f6f28bf70de5e1adb9b797794916b5f316a4d302",
+  "SKILL.md": "bdfb157d3676f422f8afa21419d4ee2153198dbb9637b5077f8372c3148862a8",
   "agents/openai.yaml": "bda148b348775b04b72103738386528fed9f7db5bc9ba1d7eaf41b31de84b804",
   "LICENSE": "032379a223e60325bc45b4e8368ad965d690a961605a4245926d69796cd8e8a7",
   "upstream_path": "skills/rookie/architect",
-  "upstream_commit": "b7bb3ee09f502ffd68cee984b8344b2af3b616e6"
+  "upstream_commit": "b7bb3ee09f502ffd68cee984b8344b2af3b616e6",
+  "SKILL.md.upstream": "7f3fd2d8d253009019defcb3f6f28bf70de5e1adb9b797794916b5f316a4d302",
+  "local_edit": "2026-11-22 本地在 frontmatter 追加 when-not-to-use 行（正文未改），哈希以本地为准"
 }

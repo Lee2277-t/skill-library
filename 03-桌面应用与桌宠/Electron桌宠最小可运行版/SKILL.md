@@ -33,10 +33,10 @@ when-not-to-use: 不用于打包安装包、代码签名、自动更新、AI 对
 
 先检查 `node`/`npm` 和项目内 `node_modules/electron/dist/electron.exe`。不要因为 Qoder 自带 Electron 就直接拿来运行项目，版本和 ABI 可能不同。
 
-缺失依赖时优先使用同目录的 `electron-windows-bootstrap` Skill，它提供：
+缺失依赖时优先使用 `electron-windows-bootstrap` 技能。以下链接指向中心库中的脚本。运行 `bootstrap-windows.ps1` 时，由 `-BootstrapSkillDir` 指定已安装的技能位置。
 
-- `../electron-windows-bootstrap/scripts/bootstrap-node.ps1`：下载、校验、解压便携 Node 到项目 `.dev/node`。
-- `../electron-windows-bootstrap/scripts/ensure-electron.cjs`：检查并在缺失时运行 `install.js` 补齐 Electron 二进制。
+- [bootstrap-node.ps1](../Electron-Windows环境搭建/scripts/bootstrap-node.ps1)：下载、校验、解压便携 Node 到项目 `.dev/node`。
+- [ensure-electron.cjs](../Electron-Windows环境搭建/scripts/ensure-electron.cjs)：检查并在缺失时运行 `install.js` 补齐 Electron 二进制。
 
 本 Skill 的 `scripts/bootstrap-windows.ps1` 是面向桌宠项目的薄封装，默认调用上述脚本；没有该 Skill 时按 `references/electron-pet-mvp.md` 的 fallback 命令处理。
 
