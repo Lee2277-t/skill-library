@@ -19,8 +19,9 @@
 
 ## 2. BGM 选型与混音
 
-Freesound 路线负责 SFX。BGM 保留用户指定音乐或 `assets/audio/bgm/` 的备选，
-授权见 `assets/audio/ATTRIBUTION.md`，不能把 SFX 许可套到音乐上。
+Freesound 路线负责 SFX。BGM 保留用户指定音乐或 `assets/audio/bgm/` 的备选
+（BGM 音频不随仓库分发，使用时自备同名文件放到该目录），授权见 `assets/audio/ATTRIBUTION.md`，
+不能把 SFX 许可套到音乐上。
 
 - 音乐能量应匹配片子结构。产品宣传片可优先试鼓点清楚的电子底；用户的调性要求优先。
   候选曲垫进成片试听，避免只因“欢快/好听”选择与产品气质不符的音乐。

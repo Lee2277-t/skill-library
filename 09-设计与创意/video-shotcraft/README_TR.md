@@ -229,7 +229,7 @@ video-shotcraft/
     ├── lib/                 # Yeniden kullanılabilir Remotion bileşenleri
     ├── scripts/             # Sayfa yakalama + Freesound CLI ve çevrimdışı testler
     └── audio/
-        └── bgm/             # 5 BGM seçeneği; SFX proje başına indirilir
+        └── bgm/             # BGM notu (ses dosyaları dahil değildir); SFX proje başına indirilir
 ```
 
 Tam iş akışı için [SKILL.md](SKILL.md), [yapım hattı](references/pipeline.md) ve [görsel QA ölçütlerine](references/aesthetic-rules.md) bakın.
@@ -238,7 +238,7 @@ Tam iş akışı için [SKILL.md](SKILL.md), [yapım hattı](references/pipeline
 
 ## Ses ve varlıklar
 
-SFX sesleri doğrudan [Freesound](https://freesound.org) üzerinden her videonun kendi projesine indirilir. Paylaşılan SFX kitaplığı kaldırılmıştır. [Kaynak kılavuzu](references/sfx-sourcing.md); arama, CC0 / CC BY filtreleme, MP3 önizleme indirme, ölçüm ve kaynak/atıf manifestlerini kapsar. Python CLI yalnızca standart kütüphaneyi kullanır; indirme ve analiz için FFmpeg gerekir, API anahtarı gerekmez. BGM seçenekleri `assets/audio/bgm/` altında yer alır.
+SFX sesleri doğrudan [Freesound](https://freesound.org) üzerinden her videonun kendi projesine indirilir. Paylaşılan SFX kitaplığı kaldırılmıştır. [Kaynak kılavuzu](references/sfx-sourcing.md); arama, CC0 / CC BY filtreleme, MP3 önizleme indirme, ölçüm ve kaynak/atıf manifestlerini kapsar. Python CLI yalnızca standart kütüphaneyi kullanır; indirme ve analiz için FFmpeg gerekir, API anahtarı gerekmez. BGM dosyaları bu depoya dahil değildir; kullanırken aynı adlı dosyaları kendiniz `assets/audio/bgm/` altına koyun (parça listesi ve lisanslar: `assets/audio/ATTRIBUTION.md`).
 
 Şablonla birlikte gelen ürün ekran görüntüleri demo amaçlıdır. Yayınlamadan önce kendi ürününüzün ekran görüntüleriyle değiştirin ve herhangi bir ürün, müşteri veya kişisel verinin anonimleştirilmesi gerekip gerekmediğini kontrol edin.
 

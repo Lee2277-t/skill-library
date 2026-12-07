@@ -68,7 +68,7 @@ node workbench/scripts/open.mjs <成片工程目录>     # 首次运行会自动
 
 - **本片音频**：成片工程 `public/` 里的音效，右侧「片中 ×N」是原片里的使用次数。
 - **Freesound**：点击入口找音效，让 Agent 按 [选材流程](../references/sfx-sourcing.md) 下载到本片，重新打开工作台后会列入本片音频。
-- **BGM 备选**：保留仓库 `assets/audio/bgm/` 中的 5 首音乐。
+- **BGM 备选**：指向仓库 `assets/audio/bgm/`；BGM 音频不随仓库分发，使用时自备同名文件放到该目录（曲目与授权见 `assets/audio/ATTRIBUTION.md`）。
 - 音频片段上轨后可裁入、变速（playbackRate）、调音量，不会哑音。
 
 ## 预览与走带

@@ -247,7 +247,7 @@ video-shotcraft/
     ├── lib/                 # Reusable Remotion components
     ├── scripts/             # Page capture + Freesound CLI and offline tests
     └── audio/
-        └── bgm/             # 5 BGM options; SFX downloaded per project
+        └── bgm/             # заметка о BGM (файлы не поставляются); SFX downloaded per project
 ```
 
 Полный процесс описан в [SKILL.md](SKILL.md), [производственном процессе](references/pipeline.md) и
@@ -263,7 +263,8 @@ video-shotcraft/
 CLI использует стандартную библиотеку Python; для загрузки и анализа нужен FFmpeg. API-ключ не требуется.
 Тайминг и сведение описаны в [sound-design.md](references/sound-design.md). Звуки шаблона сохранены для его
 воспроизведения и регрессионных проверок; для новых продуктовых роликов SFX подбираются на Freesound.
-Пять вариантов BGM остаются в `assets/audio/bgm/`.
+Пять BGM не поставляются с репозиторием; при использовании положите свои файлы с теми же именами в
+`assets/audio/bgm/` (список треков и лицензии: `assets/audio/ATTRIBUTION.md`).
 
 Скриншоты продукта в шаблоне — демонстрационные материалы. Перед публикацией замените их скриншотами своего
 продукта и проверьте, нужно ли обезличить данные продукта, клиентов или персональные данные.

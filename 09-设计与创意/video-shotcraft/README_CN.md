@@ -241,7 +241,7 @@ video-shotcraft/
     ├── lib/                 # 可复制使用的 Remotion 组件
     ├── scripts/             # 页面采集 + Freesound CLI 与离线测试
     └── audio/
-        └── bgm/             # 5 首 BGM 备选；SFX 按项目下载
+        └── bgm/             # BGM 说明页（音频文件不随仓库分发）；SFX 按项目下载
 ```
 
 完整工作流和实现要求见 [SKILL.md](SKILL.md)、[制作流水线](references/pipeline.md) 与
@@ -255,7 +255,8 @@ video-shotcraft/
 [选材指南](references/sfx-sourcing.md) 包含搜索、CC0 / CC BY 筛选、MP3 预览下载、测量与来源/署名清单。
 CLI 使用 Python 标准库，下载与分析另需 FFmpeg，无需 API key。
 钉帧和混音见 [sound-design.md](references/sound-design.md)。模板保留历史固定音频供原样预览与回归验证，
-为新产品制作时从 Freesound 选音。5 首 BGM 备选继续保留在 `assets/audio/bgm/`。
+为新产品制作时从 Freesound 选音。5 首 BGM 不随仓库分发，使用时自备同名文件放到
+`assets/audio/bgm/`（曲目与授权见 `assets/audio/ATTRIBUTION.md`）。
 
 模板内的产品截图为演示素材。对外发布成片前，请替换为你自己产品的截图，并确认其中的数据、客户信息和个人信息
 是否需要脱敏。

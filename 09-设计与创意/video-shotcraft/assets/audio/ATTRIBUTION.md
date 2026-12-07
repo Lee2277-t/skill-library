@@ -1,11 +1,12 @@
 # BGM 授权记录
 
-`assets/audio/` 只保留 BGM 备选。SFX 从 Freesound 按项目下载，来源和许可写入
+`assets/audio/bgm/` 记录 BGM 备选的曲目与授权信息；**音频文件不随仓库分发**，
+使用时自备下方同名文件放到 `assets/audio/bgm/`。SFX 从 Freesound 按项目下载，来源和许可写入
 该项目的 `public/audio/sfx/audio-manifest.json` 与 `FREESOUND-CREDITS.md`，
 流程见 [sfx-sourcing.md](../../references/sfx-sourcing.md)。
 模板历史 SFX 的原始记录见 [模板音频来源](../../template/public/audio/ATTRIBUTION.md)。
 
-## bgm/（BGM 备选，Mixkit Stock Music Free License 免署名可商用）
+## bgm/（BGM 备选曲目，Mixkit Stock Music Free License 免署名可商用）
 
 | 文件名 | 原曲名 | 艺术家 | 风格 | BPM | URL |
 |---|---|---|---|---|---|

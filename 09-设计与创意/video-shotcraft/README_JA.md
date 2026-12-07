@@ -242,7 +242,7 @@ video-shotcraft/
     ├── lib/                 # 再利用できる Remotion コンポーネント
     ├── scripts/             # ページ取得 + Freesound CLI とオフラインテスト
     └── audio/
-        └── bgm/             # BGM 5 曲。SFX はプロジェクトごとに取得
+        └── bgm/             # BGM 説明ページ（音声ファイルは同梱しない）。SFX はプロジェクトごとに取得
 ```
 
 ワークフロー全体は [SKILL.md](SKILL.md)、[制作パイプライン](references/pipeline.md)、
@@ -258,7 +258,8 @@ MP3 プレビュー取得、解析、出典とクレジットの保存手順が�
 取得・解析には FFmpeg が必要です。API キーは不要です。
 タイミングとミックスは [sound-design.md](references/sound-design.md) を参照してください。
 テンプレートの既存音声は再生・回帰確認用に保持します。新しい製品映像の SFX は Freesound で選び、
-BGM 5 曲は `assets/audio/bgm/` に引き続き収録しています。
+BGM 5 曲はリポジトリに同梱していません。使用する際は同じ名前のファイルを自前で
+`assets/audio/bgm/` に置いてください（曲目とクレジットは `assets/audio/ATTRIBUTION.md`）。
 
 テンプレートに同梱のプロダクトスクリーンショットはデモ用素材です。公開前に対象プロダクトのスクリーンショットに
 差し替え、プロダクト・顧客・個人のデータを匿名化する必要がないか確認してください。

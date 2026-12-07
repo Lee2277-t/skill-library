@@ -249,7 +249,7 @@ video-shotcraft/
     ├── lib/                 # Reusable Remotion components
     ├── scripts/             # Page capture + Freesound CLI and offline tests
     └── audio/
-        └── bgm/             # 5 BGM options; SFX downloaded per project
+        └── bgm/             # BGM note (audio files not shipped); SFX downloaded per project
 ```
 
 For the full workflow see [SKILL.md](SKILL.md), the [production pipeline](references/pipeline.md) and the
@@ -265,7 +265,8 @@ CC0 / CC BY filtering, MP3 preview downloads, measurements and source/credit man
 uses the standard library; downloading and analysis require FFmpeg. No API key is needed.
 [Sound design](references/sound-design.md) covers timing and mixing. The template retains its fixed
 historical audio for playback and regression checks; new product videos source their SFX from Freesound.
-BGM options remain in `assets/audio/bgm/`.
+BGM files are not distributed with this repository; provide files with the same names yourself into
+`assets/audio/bgm/` (track list and credits: `assets/audio/ATTRIBUTION.md`).
 
 Product screenshots bundled with the template are demonstration assets. Replace them with screenshots of your
 product before publishing, and check whether any product, customer or personal data needs to be anonymized.
