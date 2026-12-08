@@ -1,0 +1,118 @@
+[
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\AI看视频\\SKILL.md",
+    "notFor": "不做视频剪辑或生成；长视频画面覆盖稀疏，纯字幕证据不能当画面事实"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\context-compression\\SKILL.md",
+    "notFor": "不用于掩码/前缀缓存、长上下文故障诊断、原始日志落盘、跨会话语义记忆"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\create-statusline\\SKILL.md",
+    "notFor": "只画 Codex CLI 终端页脚，不做交互界面、其他宿主或编辑器状态栏"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\grilling\\SKILL.md",
+    "notFor": "不用于查事实或替用户拍板；只审问方案与决策，不代替执行"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\grill-me\\SKILL.md",
+    "notFor": "仅作入口，模型不得自动调用；有 Skill 工具时直接用 grilling"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\JS单文件拆模块验证\\SKILL.md",
+    "notFor": "不用于无关架构重写；不靠改主工程模块声明或劫持 Node 加载器让测试通过"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Karpathy 编码四原则\\SKILL.md",
+    "notFor": "不用于琐碎任务：守则以保守换速度，简单改动按判断处理"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\prove-it\\SKILL.md",
+    "notFor": "不用于变量名/调用次数这类内部细节测试；单次修 bug 不必配回归测试"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\SKILL.md",
+    "notFor": "单个小改动不必整套走；这一页只做选路，不要一次读完全部技能"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\brainstorming\\SKILL.md",
+    "notFor": "请求已说清的小改动直接做；用户选了 spike 或明确说别问了就不走本流程"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\diagnosing-superpowers\\SKILL.md",
+    "notFor": "只读报告：不改会话文件、不判定技能缺陷、不替代修复"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\dispatching-parallel-agents\\SKILL.md",
+    "notFor": "不用于相关故障、需全局系统状态或共享文件的场景；未知根因先单代理探索"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\executing-plans\\SKILL.md",
+    "notFor": "需要逐任务评审门、或计划长到后段会被压缩时，改用子代理模式"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\finishing-a-development-branch\\SKILL.md",
+    "notFor": "测试未全绿不进入；非 Git 仓库无从合并；丢弃工作只能用户明确要求"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\receiving-code-review\\SKILL.md",
+    "notFor": "不用于主动发起评审；不清楚的条目先问清，不能边猜边改"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\requesting-code-review\\SKILL.md",
+    "notFor": "不用于自己审自己的 diff；派评审只给变更上下文，不给会话史"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\subagent-driven-development\\SKILL.md",
+    "notFor": "无计划或任务紧耦合时先手工/头脑风暴；同一时刻不并行派实现子代理"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\systematic-debugging\\SKILL.md",
+    "notFor": "不做未定位根因的快速止血；3 次修复失败应停下质疑架构"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\test-driven-development\\SKILL.md",
+    "notFor": "一次性原型、生成代码、配置文件属例外要先问；其余不能先写实现后补测试"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\using-git-worktrees\\SKILL.md",
+    "notFor": "已在隔离工作区或用户拒绝时不再新建；子模块按普通仓库处理"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\using-superpowers\\SKILL.md",
+    "notFor": "被派执行具体任务的子代理忽略本技能；用户指令优先于技能"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\verification-before-completion\\SKILL.md",
+    "notFor": "只做交差前的证据门：不写测试也不修 bug，没有验证输出不能宣称完成"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\writing-plans\\SKILL.md",
+    "notFor": "单步小改动不必写计划；多子系统要先拆成多份计划再写"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\Superpowers 开发流程\\skills\\writing-skills\\SKILL.md",
+    "notFor": "不用于一次性方案、项目专属约定，或能用正则/校验机检的约束"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\按任务选择技能\\SKILL.md",
+    "notFor": "不是每次任务的强制前置；用户点名技能优先，默认不动 DSH 账本"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\代码审查\\SKILL.md",
+    "notFor": "只审指定改动的只读评审：不改代码、不发评论；不报既有问题与风格碎屑"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\记忆系统设计\\SKILL.md",
+    "notFor": "不用于文件草稿/日志、会话压缩与交接摘要、单轮内 token 优化"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\技能安装\\SKILL.md",
+    "notFor": "不创建或修改技能内容；.system 预装技能无需安装，目标已存在会中止"
+  },
+  {
+    "path": "D:\\workspace\\skill\\00-通用技能\\技能创建\\SKILL.md",
+    "notFor": "宿主已有受维护的 skill-creator 时先用它；不负责安装，也不覆盖用户指定格式"
+  }
+]

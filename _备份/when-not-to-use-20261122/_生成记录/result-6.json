@@ -1,0 +1,114 @@
+[
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\Claude SEO 全站审计\\skills\\seo-programmatic\\SKILL.md",
+    "notFor": "不用于单页内容审计、外链建设、技术抓取排查；只针对数据批量生成的页面"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\Claude SEO 全站审计\\skills\\seo-schema\\SKILL.md",
+    "notFor": "仅做结构化数据检测、校验与生成；不查技术抓取、内容策略与页面速度"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\Claude SEO 全站审计\\skills\\seo-sitemap\\SKILL.md",
+    "notFor": "只管 XML 站点地图的校验与生成；不查技术抓取、内容策略与索引状态排查"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\Claude SEO 全站审计\\skills\\seo-sxo\\SKILL.md",
+    "notFor": "只诊断意图与页面类型错配；不做技术审计、schema 生成、本地 GBP 与图片优化"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\Claude SEO 全站审计\\skills\\seo-technical\\SKILL.md",
+    "notFor": "只做技术侧抓取、索引、速度与渲染审计；不覆盖内容策略、外链、意图匹配与图片优化"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\网页字体子集化\\SKILL.md",
+    "notFor": "不做字体设计/选型/授权判断；不做格式互转；缺字检查须 ttf/otf 原件，woff/woff2 读不了 cmap"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\网站部署上线\\SKILL.md",
+    "notFor": "不写实现与代码、不管后端/数据库/存储；非 Qoder Sites 主机或纯本地交付不走这里"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\网站搭建\\SKILL.md",
+    "notFor": "不管发布上线、后端/数据库/存储管理与 QCA 智能体接入；非 Qoder Sites 项目不走这里"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\网站管理\\SKILL.md",
+    "notFor": "不写应用代码、不做发布；也查不了业务数据行——没有表/行浏览与任意 SELECT"
+  },
+  {
+    "path": "D:\\workspace\\skill\\10-网站与部署\\站点接入AI助手\\SKILL.md",
+    "notFor": "只做站点内的 QCA 智能体接入；不接非 AI 搭建与发布，不接手贴 PAT 或挪用 QODER_PAT"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\agent-storage-cleanup\\SKILL.md",
+    "notFor": "不动源码、Git 数据、会话、技能/插件、凭据与文档；也不用来排查「记忆」问题"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\GitHub发布前审计\\SKILL.md",
+    "notFor": "不因普通本地提交自动触发；PASS 不是完整安全证明，加载本技能也不授权发布"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\OpenAI文档查询\\SKILL.md",
+    "notFor": "不处理只提到 Codex 的普通软件任务；只引 OpenAI 官方域名，不覆盖其他厂商文档"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\Qoder技能落盘闸门\\SKILL.md",
+    "notFor": "只在宿主返回技能编辑阻塞错误（确认/路径变更/目标不符）时用；普通技能编辑不用"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\安全审计六步法\\SKILL.md",
+    "notFor": "不探测线上端点、生产身份与共享设施，不改目标源码；只给问题与最小修复建议"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\电脑操作\\SKILL.md",
+    "notFor": "不用 UI 自动化跑终端命令、操作终端应用、登录改密、密码管理器与系统安全设置"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\技术选型比较\\SKILL.md",
+    "notFor": "需求没定清时不直接出方案；不做具体实现、部署执行与性能调优，只比较推荐技术栈"
+  },
+  {
+    "path": "D:\\workspace\\skill\\11-开发辅助\\项目大扫除\\SKILL.md",
+    "notFor": "只做合并、删除、拦截的减法；不加新功能，也不顺手拆已超标的文件"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\QMind知识库检索\\SKILL.md",
+    "notFor": "不支持 HTTP 明文导入，只能移动同库普通叶子文档；写入结果未知时不重放"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\Qoder帮助与设置\\SKILL.md",
+    "notFor": "不做运行时故障诊断与修复，不管 Qoder IDE/CLI/JetBrains/SDK，也不写用户自己应用的设置"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\Qoder协作\\SKILL.md",
+    "notFor": "不用于单人编码，也不接 GitHub 等外部协作平台；建议发起 Discussion 不等于授权创建"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\RepoWiki知识编辑\\SKILL.md",
+    "notFor": "只改已生成的 Wiki 与知识卡；不改工作树，首次生成与规划走 knowledge-plan"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\RepoWiki知识规划\\SKILL.md",
+    "notFor": "只写 wiki_plan.yaml 前置配置；scope 文件范围过滤本版无效，也不改已生成内容"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\WorkBuddy Token用量统计\\SKILL.md",
+    "notFor": "不推断其他产品额度、账单或剩余额度；日志汇总不等于供应商计费"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\安装桌面宠物\\SKILL.md",
+    "notFor": "不管桌宠开关、尺寸与已装宠物切换；不删除覆盖已有宠物、不装 Hook、不改其他 Agent 配置"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\查找扩展\\SKILL.md",
+    "notFor": "不用于普通任务或仅禁用、卸载、配置本 Skill 的请求；只装用户选定的那一个"
+  },
+  {
+    "path": "D:\\workspace\\skill\\12-平台集成\\企业微信全能套件\\SKILL.md",
+    "notFor": "不把普通本地文件默认传成企微产物；PPT 无导出，周期日程/会议、微盘移动删除、邮件草稿撤回不支持"
+  },
+  {
+    "path": "D:\\workspace\\skill\\13-外部开源资源\\external-project-toolkit\\SKILL.md",
+    "notFor": "参考卡只是上游文档摘要，不能替代上游完整技能与运行时；不因收录而批量安装"
+  }
+]
