@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-![Codex Game Studio Skill hero](assets/codex-gamestudio-skill-hero-real-pencil.png)
+![Codex Game Studio Skill hero](assets/codex-gamestudio-skill-hero-real-pencil.webp)
 
 <!-- showcase-start -->
 ## Game Showcase
@@ -24,11 +24,11 @@ A sci-fi battle, auto-combat, and character progression showcase. This type of p
 - [Gameplay video](assets/showcase/sequence-decipher/gameplay.mp4)
 
 <p>
-  <img src="assets/showcase/sequence-decipher/battle-start.png" width="170" alt="Sequence Decipher battle start">
-  <img src="assets/showcase/sequence-decipher/battle-combat.png" width="170" alt="Sequence Decipher battle combat">
-  <img src="assets/showcase/sequence-decipher/character-panel.png" width="170" alt="Sequence Decipher character panel">
-  <img src="assets/showcase/sequence-decipher/missions.png" width="170" alt="Sequence Decipher missions">
-  <img src="assets/showcase/sequence-decipher/chip-inventory.png" width="170" alt="Sequence Decipher chip inventory">
+  <img src="assets/showcase/sequence-decipher/battle-start.webp" width="170" alt="Sequence Decipher battle start">
+  <img src="assets/showcase/sequence-decipher/battle-combat.webp" width="170" alt="Sequence Decipher battle combat">
+  <img src="assets/showcase/sequence-decipher/character-panel.webp" width="170" alt="Sequence Decipher character panel">
+  <img src="assets/showcase/sequence-decipher/missions.webp" width="170" alt="Sequence Decipher missions">
+  <img src="assets/showcase/sequence-decipher/chip-inventory.webp" width="170" alt="Sequence Decipher chip inventory">
 </p>
 
 ### Bonus Hoops
@@ -39,8 +39,8 @@ A casual pachinko/basketball and multilingual UI showcase. This type of project 
 - [Gameplay video](assets/showcase/bonus-hoops/gameplay.mp4)
 
 <p>
-  <img src="assets/showcase/bonus-hoops/shop.png" width="210" alt="Bonus Hoops shop">
-  <img src="assets/showcase/bonus-hoops/settings.png" width="210" alt="Bonus Hoops settings">
+  <img src="assets/showcase/bonus-hoops/shop.webp" width="210" alt="Bonus Hoops shop">
+  <img src="assets/showcase/bonus-hoops/settings.webp" width="210" alt="Bonus Hoops settings">
 </p>
 
 Questions, feedback, or progress updates: [@sequence_decipher on Threads](https://www.threads.com/@sequence_decipher)
