@@ -166,6 +166,12 @@ $p.ExitCode
 
 给出 Node/npm 路径与版本、Electron 版本、启动器路径、自检产物路径、失败原因（如有）。明确列出未自动验证的交互，不要把“截图通过”说成“功能全部通过”。
 
+## 何时不用
+
+- 缺的是安装包、代码签名、自动更新、上架分发：用 electron-builder 或 Electron Forge；这里只把开发环境拉起来，硬做分发会停在「能双击、装不上」。
+- `node_modules` 已完整、问题在启动参数、单实例锁或工作目录：先读主进程日志与项目约定；重建便携 Node 会白装几百 MB，还可能把项目锁定的版本换掉。
+- macOS / Linux / 无桌面会话的 CI：本流程按 Windows + 便携 Node + win-x64 二进制写死；照抄会拿到错的二进制和 shell 命令，最后误报「Electron 装不上」。
+
 ## 常见坑
 
 - `npm install` 成功不等于 Electron 可运行，必须检查 `dist/electron.exe`。

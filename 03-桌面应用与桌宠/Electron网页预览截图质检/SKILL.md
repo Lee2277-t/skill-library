@@ -172,3 +172,9 @@ Windows + Electron 44.9.3 上实测：
 - 桌面请求 1280×1000 被屏幕裁到约 1248×758，实际 `clientWidth` 1233。
 - 390×844 移动窗口实际 `clientWidth` 376（滚动条），截图按 DPR 2 输出 782×1690。
 - 内嵌浏览器报 viewport 0×0 后，Electron `capturePage` + `executeJavaScript` 能完成桌面和移动端截图；桌宠进程必须保持运行。
+
+## 何时不用
+
+- 内嵌浏览器或 Playwright 截图正常：直接用它们（`fullPage` 一条命令就够）；另起 Electron 是额外进程，还多一个可能被误杀的对象。
+- 要整页长截图或打印级版面：`capturePage()` 只截可见视口，靠滚动拼图容易漏页尾与吸顶遮挡；转 Playwright 的 `fullPage` 或导出打印 PDF。
+- 要真机结论（微信 webview、iOS Safari、安卓机型、真实触摸）：Chromium 的「通过」不能替目标运行时；转真机，发布后才发现的问题只能回滚。

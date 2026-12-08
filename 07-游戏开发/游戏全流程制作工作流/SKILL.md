@@ -112,6 +112,12 @@ End every substantial game-project response with:
 
 If a handoff file was not updated, state why.
 
+## 何时不用
+
+- 只做单个资源（一张角色表、一套背景、一条 UI 流程）：走对应素材技能（`character-sprite-maker` / `assetelier` / `game-bg-series-generation`）；这里的分阶段门禁与交接文件对单张图是纯开销。
+- 不是游戏（本地工具、网站、小程序、文档流水线）：转对应技能；套上 phase gate 会把交付节奏拖成「永远在原型」，验收标准也错位。
+- 要原样复刻受版权作品（角色、界面、音乐、关卡）：只借工艺标准，不复制素材与专有设定；照抄会直接卡在发布与法务，改回来等于重做。
+
 ## References
 
 - `references/roles.md`: ownership, decision rights, and cross-discipline handoffs

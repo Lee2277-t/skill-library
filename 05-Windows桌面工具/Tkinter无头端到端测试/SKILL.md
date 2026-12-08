@@ -101,3 +101,9 @@ python scripts/capture_window.py --title 翻译工具 --out shot.png --pid 4321
 - `--offline` 这类开关常在模块顶层 monkeypatch `socket`，同一进程后续任何联网都会失败；
   需要联网的后续步骤另起进程。
 - 报告里区分「界面日志显示成功」与「文件确实存在」，两者都要有。
+
+## 何时不用
+
+- 纯逻辑/纯函数回归、CLI 工具、没有 GUI 的 pytest：拉起 Tk 主循环与截图是纯开销；直接单测，跑得快也不会受桌面会话影响。
+- 非 Tkinter 界面（Qt、WinForms、Electron、网页）：驱动面完全不同，转 `electron-web-preview-qa` / `qoder-inapp-browser-ui-qa` / 真机；照搬驱动代码只会得到「控件找不到」。
+- 无桌面会话的无人值守 runner：窗口建不起来就退出码 3，别把「起不来」当「通过」；改用逻辑测试，或换带交互会话的机器。

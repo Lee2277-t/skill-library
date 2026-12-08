@@ -29,6 +29,12 @@ when-not-to-use: 不因普通本地提交自动触发；PASS 不是完整安全�
 - 50MB 是本脚本的保守阈值，不是所有平台或所有发布方式的统一限制。核对实际目的地规则，不能为了通过脚本隐瞒大文件。
 - 规则匹配会漏检，也会误报；不要把 PASS 称为“无任何密钥”，不要输出完整凭据。使用当前可用认证机制，不沿用原作者机器上的凭据文件路径。
 
+## 验收
+
+- [ ] 审计对象是实际上传清单：已跟踪文件、暂存区差异与新增文件都检查过，不只看工作区当前状态。
+- [ ] 报告写明覆盖缺口（提交范围、文件数、2MB 截断、忽略语义）；PASS 只表述为「规则内未命中」，不表述为「无密钥」。
+- [ ] 发布动作在用户授权范围内；发布后回读远端分支/Release 与实际版本，认证或网络失败先定位再决定是否重试。
+
 按需读 [发布步骤](references/publish-runbook.md)、[检查清单](references/preflight-checklist.md)、[密钥模式](references/secret-patterns.md)、[README 与 Pages](references/readme-and-pages.md)、[CI 模板](references/ci-templates.md)、[认证参考](references/auth-without-gh.md)。这些是上游资料；环境事实和用户授权以当前会话为准。
 
 交付列出范围、发现与修复、未覆盖项；执行发布时提供远端链接和回读结果。来源及权利边界见 [_来源.md](_来源.md)。

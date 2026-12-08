@@ -50,3 +50,9 @@ This single command runs `node --check scripts/miniapp_engineering_cli.mjs`, `np
 - Use absolute project paths for local scanning. Do not scan home, `.ssh`, `.codex`, `.claude`, keychain, or unrelated private folders.
 - Security scan output must report file path, line number, rule, severity, and remediation direction; avoid echoing raw secret-like values.
 - Use official CloudBase or WeChat tools for actual deployment. This skill gives planning, inspection, validation, and release checklists; it does not replace human confirmation for production actions.
+
+## 何时不用
+
+- 要真正部署、发布、提交审核：本技能只出预检与清单，实际发布走官方工具并要人工确认；当部署器用会停在上传前，还容易漏掉后台配置。
+- 不是小程序（H5、App、公众号、支付宝小程序）：目录结构、`app.json` 与 CLI 的假设全不成立；转对应技能，硬扫只会得到一堆误报。
+- 要判定隐私合规：`miniapp_security_quick_scan` 是启发式快扫；隐私接口、`requiredPrivateInfos` 与《隐私保护指引》勾选转 `wechat-miniprogram-privacy-audit`，零命中不等于合规。

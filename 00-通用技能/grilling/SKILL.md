@@ -1,6 +1,7 @@
 ---
 name: grilling
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+description: 提供英文 design-tree 式追问方法（每轮问 frontier、每题给推荐答案）。不单独触发；用户说「拷打我 / 追问我 / grill me」时走 grill（追问拷打）入口，由它决定是否采用本方法。
+disable-model-invocation: true
 when-not-to-use: 不用于查事实或替用户拍板；只审问方案与决策，不代替执行
 ---
 

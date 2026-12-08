@@ -98,3 +98,9 @@ powershell -NoProfile -Command "Stop-Process -Id <pid>,<pid> -Force"
 - [scripts/cors-server.py](scripts/cors-server.py) — 只绑 127.0.0.1、带 CORS 头的一次性夹具服务器，自动选空闲端口并自超时退出。
 - [scripts/zipcheck.py](scripts/zipcheck.py) — zip 条目名 + CRC + 归档成员逐文件 MD5 校验，ASCII 摘要走 stdout、中文详情走 UTF-8 报告。
 - [references/pitfalls.md](references/pitfalls.md) — Git Bash / PowerShell / 端口 / Electron 的本机坑速查与判读规则。
+
+## 何时不用
+
+- 数值逻辑还没验过、夹具还没建：先用 `offline-web-tool-fixture-regression` 把导入/计算/导出跑绿，再打包；包体校验再严，也只是把错的逻辑封得更整齐。
+- 要视觉或交互结论（布局、横向溢出、复制按钮、弹窗）：转 `electron-web-preview-qa`；`zipcheck.py` 只证明包与源一致，不证明页面能用。
+- 真实下载、真实 Excel 打开、签名与安装器：技能里已标未验证，也超出范围；这些转手工验收或发布流程，别在报告里写成「已实测」。

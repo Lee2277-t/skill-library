@@ -2,7 +2,7 @@
 
 **中文** | [English](README.en.md)
 
-![Codex 遊戲工作室技能介紹圖](assets/codex-gamestudio-skill-hero-real-pencil-zh.webp)
+![Codex 遊戲工作室技能介紹圖](assets/codex-gamestudio-skill-hero-real-pencil-zh.png)
 
 <!-- showcase-start -->
 ## 實際遊戲展示
@@ -24,11 +24,11 @@
 - [Gameplay video](assets/showcase/sequence-decipher/gameplay.mp4)
 
 <p>
-  <img src="assets/showcase/sequence-decipher/battle-start.webp" width="170" alt="Sequence Decipher battle start">
-  <img src="assets/showcase/sequence-decipher/battle-combat.webp" width="170" alt="Sequence Decipher battle combat">
-  <img src="assets/showcase/sequence-decipher/character-panel.webp" width="170" alt="Sequence Decipher character panel">
-  <img src="assets/showcase/sequence-decipher/missions.webp" width="170" alt="Sequence Decipher missions">
-  <img src="assets/showcase/sequence-decipher/chip-inventory.webp" width="170" alt="Sequence Decipher chip inventory">
+  <img src="assets/showcase/sequence-decipher/battle-start.png" width="170" alt="Sequence Decipher battle start">
+  <img src="assets/showcase/sequence-decipher/battle-combat.png" width="170" alt="Sequence Decipher battle combat">
+  <img src="assets/showcase/sequence-decipher/character-panel.png" width="170" alt="Sequence Decipher character panel">
+  <img src="assets/showcase/sequence-decipher/missions.png" width="170" alt="Sequence Decipher missions">
+  <img src="assets/showcase/sequence-decipher/chip-inventory.png" width="170" alt="Sequence Decipher chip inventory">
 </p>
 
 ### Bonus Hoops
@@ -39,8 +39,8 @@
 - [Gameplay video](assets/showcase/bonus-hoops/gameplay.mp4)
 
 <p>
-  <img src="assets/showcase/bonus-hoops/shop.webp" width="210" alt="Bonus Hoops shop">
-  <img src="assets/showcase/bonus-hoops/settings.webp" width="210" alt="Bonus Hoops settings">
+  <img src="assets/showcase/bonus-hoops/shop.png" width="210" alt="Bonus Hoops shop">
+  <img src="assets/showcase/bonus-hoops/settings.png" width="210" alt="Bonus Hoops settings">
 </p>
 
 有問題、想交流或想看更多進度，可以到 Threads 找我：[@sequence_decipher](https://www.threads.com/@sequence_decipher)

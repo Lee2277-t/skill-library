@@ -141,6 +141,12 @@ wp.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE,
    - `D:/翻译工具/samples/示例-文字版_双语.pdf`、`示例-扫描版_双语.pdf`、`示例-英文报告_双语.docx`
    - `D:/翻译工具/samples/保密模式样例/`：日文 / 俄文 docx、多语种 PDF、扫描版 PDF
 
+## 何时不用
+
+- 只缺译文、版式已经对：先把译文拿到手（`ctranslate2-offline-mt-integration` 或人工译），本技能只管排版；没译文就跑，会产出「原文后跟一段原文」的重复页，还得整篇回滚。
+- 加密 PDF、旋转页、跨页表格：技能里已标未验证；redaction 不可逆，硬跑会把左半页原件一起擦掉，只能回原始文件重来。
+- 只是要读内容、提取文字或做问答：转 `pdf` 类技能；为了读一页走整套 OCR + inpaint，慢且会改动原文件，最后还得解释为什么文件被改过。
+
 ## Resources
 
 - [references/word-bilingual-docx.md](references/word-bilingual-docx.md) — Word 段落收集、pPr 剥离、run 字体/颜色/继承完整代码

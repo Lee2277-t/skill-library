@@ -1,6 +1,7 @@
 ---
 name: cover-mv-subtitles
 description: 为翻唱 MV、歌词 MV 制作或审查中日双语歌词字幕。用于歌词时间轴、断行、画面负空间、字色、手机可读性、ASS 烧录及 SRT 导出。
+when-not-to-use: 只排歌词层；整片 MV 转 music-mv，不产译文，卡拉 OK/竖排未验证
 ---
 
 # 翻唱 MV 字幕排版
@@ -46,5 +47,11 @@ try {
 
 - [字幕规范](references/02-字幕规范.md)用于时间轴格式、排版、预览与段落设计。
 - [制作流程](references/01-流程规范.md)用于需要从音频做到成片的项目。
-- [研究笔记](references/03-研究笔记.md)和 [字体库](references/04-字体库.md)用于选择版式和字体。`assets/sample-hero.webp` 和 `assets/sample-sections.webp` 是视觉对照样例。
+- [研究笔记](references/03-研究笔记.md)和 [字体库](references/04-字体库.md)用于选择版式和字体。`assets/sample-hero.png` 和 `assets/sample-sections.png` 是视觉对照样例。
 - 卡拉 OK、竖排和定制运动属于单独的排版实验。卡拉 OK 先有音节时间轴，竖排先验证长音、标点和混排。
+
+## 何时不用
+
+- 要整支 MV（分镜、角色、镜头运动、压歌出片）：转 `music-mv`；这里只做歌词层，硬用会得到「字幕很好、画面没有」。
+- 需要翻译或校译文：本技能按已给译文排版，不产译文；把机翻直接烧进成片，改一句就要重渲整段。
+- 卡拉 OK 逐字、竖排、定制运动：文件里已列为单独实验，先有音节时间轴或先验证混排；直接套主流程会把断行、字号和停留时间算错。

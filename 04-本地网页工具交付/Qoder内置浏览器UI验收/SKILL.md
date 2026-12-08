@@ -92,6 +92,12 @@ when-not-to-use: 不做视觉结论（配色/遮挡/断点），也不替纯函�
 | `Node is not a file input element` | uid 指向 hidden input 或其非 input 包装 | unhide → 重新 snapshot → 再 `upload_file` |
 | `Browser operation timed out after 15000ms` | 脚本内含长等待/被 hidden 卡住 | 拆成「触发」+「轮询读状态」两次调用 |
 
+## 何时不用
+
+- `file://` 页面、或夹具与被测页不同源：导航与上传都更易失败，先起 `127.0.0.1` 静态服务器；硬跑会得到一串与代码无关的超时。
+- 页面在后台 tab 或 `visibilityState=hidden`：依赖动画帧的等待会卡满 15000ms，触发脚本可能仍在跑；先 `select_page` 确认可见性，再按「触发 / 轮询」两次调用。
+- 要真机行为（微信 webview、iOS Safari、真实触摸）：无 surface 的 Chromium 不代表目标运行时；转真机，别把功能级断言写成「真机已验」。
+
 ## 片段库
 
 粘贴进 `evaluate_script` 的 `function` 参数即可；选择器按被测页实际 id 替换。

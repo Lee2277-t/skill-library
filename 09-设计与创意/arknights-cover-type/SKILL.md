@@ -113,7 +113,7 @@ seal(text, color)                          # 朱印（两字竖排）
 
 底衬尺寸：**字标外扩 1.10–1.15 倍**，偏移不超过字高的 8%。上一版把纸片做成 1.25 倍、还压住厂牌条，整张图就被纸吃掉了。
 
-参考图：`<skill>/reference/example-painted.webp`（整词描边 + 底衬 + 环绕 + 附着）、`<skill>/reference/compare-official.webp`（官方 vs 逐字贴纸 vs 整词）。
+参考图：`<skill>/reference/example-painted.png`（整词描边 + 底衬 + 环绕 + 附着）、`<skill>/reference/compare-official.png`（官方 vs 逐字贴纸 vs 整词）。
 
 ### 4.3 如果用图像模型出图案
 
@@ -252,4 +252,10 @@ halftone: 亮部 mask = clip((lum-0.62)/0.38)^1.2, pitch 5, 压 6%
 grain 1.2%，R×1.012 / B×0.988
 ```
 
-参考成品：`<skill>/reference/sleeve-ivory.webp`、`sleeve-red.webp`。
+参考成品：`<skill>/reference/sleeve-ivory.png`、`sleeve-red.png`。
+
+## 何时不用
+
+- 整支 MV（分镜、镜头运动、歌词时间轴、压歌出片）：这里只出静态封面帧，转 `music-mv`；把封面语法当全片版式用，会得到一套「每帧都像封面、连起来不动」的片子。
+- 纯手绘插画、角色立绘、场景美术：本文只负责字与版式，底图要另找图像生成或画师；当成出图技能用，交付的会是「字很讲究、画面很空」的封面。
+- 要复刻官方 logo、厂牌条原字样、角色形象：只借语法（巨型字标 / 三层微字 / 单点强调色），不描官方标识与角色；照抄即使做出来也不能发，返工等于重做。
