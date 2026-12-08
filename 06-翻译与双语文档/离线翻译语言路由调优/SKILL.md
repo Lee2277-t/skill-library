@@ -1,6 +1,6 @@
 ---
 name: offline-mt-language-routing-tuning
-description: "Tune and forensically verify language routing in an offline multi-model MT app (small English model plus an NLLB-style multilingual model): probe every extracted segment's verdict with letter counts and detector confidence, raise the Latin gate so short English titles stay on the English model (measured ≥40 letters AND prob ≥0.9), put an exact-match heading lookup before should_translate to kill whole-sentence hallucinations on short titles and rescue kanji-only Japanese headings skipped as Chinese, then quantify the payoff with a peak-RSS A/B. Use when a plain English document loads the ~800 MB multilingual model, when 意大利文/西班牙文 shows up in the per-language counts of an English file, when short headings translate to unrelated sentences, or when routing thresholds must be re-tuned after a model swap. Trigger words: 语种路由, 语种误判, 多语种模型误加载, langdetect 阈值, 短标题查表, heading lookup, should_translate 顺序, 峰值内存, route probe, NLLB routing."
+description: "排查并调优离线多模型翻译应用的语种路由：先对抽取出的每个片段取证（字母数、检测置信度），再收紧拉丁字母门槛（≥40 字母且置信度≥0.9），让短英文标题留在英文模型，并在 should_translate 之前插入精确匹配的短标题查表，消除整句乱译、救回被判为中文的日文汉字标题，最后用峰值内存 A/B 量化收益。用于普通英文文档误加载约 800MB 多语种模型、英文文件的语言计数里混入意大利文/西班牙文、短标题被译成无关句子，或换模型后需要重调路由阈值。触发词：语种路由 / 语种误判 / 多语种模型误加载 / langdetect 阈值 / 短标题查表 / heading lookup / should_translate / 峰值内存 / route probe / NLLB routing"
 when-not-to-use: 不负责模型加载、解码参数与断网证明；阈值不可照搬其他模型组合
 ---
 
@@ -15,8 +15,9 @@ titles with a deterministic lookup third, and prove the payoff in peak memory an
 Never tune the threshold before printing the per-segment evidence — the numbers that look
 reasonable are usually the wrong ones.
 
-Reference implementation that these numbers came from: [D:\翻译工具\core\lang_detect.py](file:///D:/翻译工具/core/lang_detect.py),
-[D:\翻译工具\core\heading_terms.py](file:///D:/翻译工具/core/heading_terms.py).
+Reference implementation that these numbers came from — historical project paths on the
+author's machine, not guaranteed to exist: `D:\翻译工具\core\lang_detect.py`,
+`D:\翻译工具\core\heading_terms.py`.
 
 ## Boundaries with neighbouring skills
 
