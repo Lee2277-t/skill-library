@@ -1,4 +1,4 @@
-# Hallmark
+﻿# Hallmark
 
 **A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated.**
 
@@ -60,7 +60,7 @@ Ten of the fifty. A theme is a material, not a plan: it never says what a page c
 
 ## Custom
 
-Say **custom** and Hallmark drops the themes: no plan, no components, no palette recipe, only the floor, the gates and a short direction in [`direction.md`](skills/hallmark/references/direction.md) to find one idea that only this client has and let it run the page.
+Say **custom** and Hallmark drops the themes: no plan, no components, no palette recipe, only the floor, the gates and a short direction in [`direction.md`](references/direction.md) to find one idea that only this client has and let it run the page.
 
 ## How a build runs
 
@@ -112,3 +112,4 @@ npx skills add nutlope/hallmark -g
 MIT. Use it, fork it, ship it.
 
 The photo library (`skills/hallmark/scripts/photos.json`) lists photographs hosted on Wikimedia Commons and holds no image files. Each keeps its own licence (CC0, public domain, CC BY or CC BY-SA), and Hallmark credits every one it uses on the page. It does not use stock sites (Unsplash, Pexels, Pixabay), whose terms bar AI tools from picking their images.
+

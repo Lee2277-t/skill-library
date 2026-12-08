@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/taste-skill-wordmark-dark.png" />
     <img src="assets/taste-skill-wordmark.png" alt="Taste Skill" width="340" />
@@ -131,7 +131,7 @@ The skill is built from a study of 247 curated sites. A build runs in six steps:
 5. Checks the page in a real browser at three widths and fails it on slop.
 6. Looks at its own screenshots and fixes the top three problems, up to three rounds.
 
-A build takes roughly 30 to 45 minutes and a few hundred thousand tokens. Details are in the [changelog](CHANGELOG.md) and the [study](skills/taste-skill/references/research.md).
+A build takes roughly 30 to 45 minutes and a few hundred thousand tokens. Details are in the [changelog](CHANGELOG.md) and the [study](references/research.md).
 
 Dashboards and app screens (v2.1) take their own route: the skill deals one of the app styles distilled from real product screens, builds the shell, the data, the charts and the tables to those numbers, and checks the result with app rules: quiet panels, aligned figures, colour spent on data, a phone layout where the navigation folds away. A product's landing page builds the app it shows the same way, so its screenshots look like a working product.
 
@@ -232,3 +232,4 @@ If Taste Skill helps you, consider sponsoring:
 ## License
 
 [MIT License](LICENSE) · Copyright (c) 2026 Leonxlnx
+
