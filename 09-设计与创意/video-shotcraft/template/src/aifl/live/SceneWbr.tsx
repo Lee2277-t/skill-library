@@ -104,7 +104,7 @@ export const SceneWbr: React.FC<SceneWbrProps> = (props) => {
 
   return (
     <>
-      <PageCam src="textures/live/wbr-full.png" pageH={PAGE_H} keys={CAM_KEYS} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
+      <PageCam src="textures/live/wbr-full.webp" pageH={PAGE_H} keys={CAM_KEYS} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
         {blocks.map((p, i) => {
           const cue = cueFor(i);
           // paper cover wipes away left→right (anchored right, width 100%→0)

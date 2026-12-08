@@ -18,7 +18,7 @@
     "title": "Self-healing CI triage router"
    },
    {
-    "file": "card2.png",
+    "file": "card2.webp",
     "x": 781.328125,
     "y": 247,
     "w": 357.328125,
@@ -26,7 +26,7 @@
     "title": "Screenshot-grounded retrieval agents"
    },
    {
-    "file": "card3.png",
+    "file": "card3.webp",
     "x": 408,
     "y": 616,
     "w": 357.328125,
@@ -34,7 +34,7 @@
     "title": "On-device continual tuning PoC"
    },
    {
-    "file": "card4.png",
+    "file": "card4.webp",
     "x": 781.328125,
     "y": 616,
     "w": 357.328125,
@@ -42,7 +42,7 @@
     "title": "Confidence-routed model cascade"
    },
    {
-    "file": "card5.png",
+    "file": "card5.webp",
     "x": 1154.65625,
     "y": 616,
     "w": 357.34375,
@@ -50,7 +50,7 @@
     "title": "Tabular foundation probes"
    },
    {
-    "file": "card6.png",
+    "file": "card6.webp",
     "x": 408,
     "y": 1009,
     "w": 357.328125,
@@ -58,7 +58,7 @@
     "title": "Sensor drift early-warning"
    },
    {
-    "file": "card7.png",
+    "file": "card7.webp",
     "x": 781.328125,
     "y": 1009,
     "w": 357.328125,
@@ -66,7 +66,7 @@
     "title": "Dialect-robust speech recognition"
    },
    {
-    "file": "card8.png",
+    "file": "card8.webp",
     "x": 1154.65625,
     "y": 1009,
     "w": 357.34375,
@@ -74,7 +74,7 @@
     "title": "Warehouse re-ID robustness"
    },
    {
-    "file": "card9.png",
+    "file": "card9.webp",
     "x": 408,
     "y": 1402,
     "w": 357.328125,
@@ -82,7 +82,7 @@
     "title": "nano-lab: automated research loop"
    },
    {
-    "file": "card10.png",
+    "file": "card10.webp",
     "x": 781.328125,
     "y": 1402,
     "w": 357.328125,

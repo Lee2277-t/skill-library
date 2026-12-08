@@ -24,7 +24,7 @@ const cards = layout.papers.cards;
 const PAGE_H = layout.papers.pageH;
 const MONO = FONT.mono;
 const AMBER = 'oklch(52% 0.115 65)';
-const FILES = ['paper1.png', 'paper2.png', 'paper3.png', 'paper4.png', 'paper5.png'];
+const FILES = ['paper1.webp', 'paper2.webp', 'paper3.webp', 'paper4.webp', 'paper5.webp'];
 // 截图实测：每张卡里"与项目相关"项目名那一行（页面 px，卡内坐标）——高亮条只盖这一行
 const HL_TOP = 156, HL_H = 20, HL_LEFT = 16;
 const HL_W = [187, 244, 247, 240, 191];
@@ -130,7 +130,7 @@ export const ListStackPress: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#faf7f2' }}>
-      <PageCam2D src="textures/live/papers-full.png" pageH={PAGE_H} keys={CAM_KEYS} ease={LINEAR}>
+      <PageCam2D src="textures/live/papers-full.webp" pageH={PAGE_H} keys={CAM_KEYS} ease={LINEAR}>
         {/* cover the printed cards so blank slots stack in */}
         {cards.map((c, i) => (
           <div

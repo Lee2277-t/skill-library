@@ -59,7 +59,7 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA 标志"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.webp" width="200" alt="APINEBULA 标志"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -69,7 +69,7 @@
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="OpenLux 标志"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.webp" width="168" alt="OpenLux 标志"></a><br>
   <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
@@ -164,7 +164,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 拆成镜头 / 转场 / 字幕 / 音效多轨；选中任意镜头可以改文案、字号和颜色，镜头可挪、可裁、可变速，镜头库里的
 150 个镜头都能直接拖上轨，改完用 Remotion 导出。预览与渲染逐帧一致。
 
-![动效工作台](workbench/docs/overview.png)
+![动效工作台](workbench/docs/overview.webp)
 
 [工作台图文指南：各区域与功能](workbench/GUIDE.md) · [成片接入契约](references/workbench.md)
 
@@ -295,7 +295,7 @@ Video Shotcraft 的搜索与下载 CLI 为独立实现。
 
 海外用户可通过 Ko-fi 用银行卡或 PayPal 一次性支持；国内用户可用下方微信：
 
-<img src="assets/wechat-sponsor.jpg" alt="微信赞助收款码" width="280">
+<img src="assets/wechat-sponsor.webp" alt="微信赞助收款码" width="280">
 
 微信扫一扫，金额随意。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 
@@ -325,7 +325,7 @@ Video Shotcraft 的搜索与下载 CLI 为独立实现。
 
 欢迎加入「Vincent 的 AI 交流群 8」，一起交流 AI 应用、编程和视频创作。
 
-<a href="assets/wechat-group.png?v=8"><img src="assets/wechat-group.png?v=8" alt="Vincent 的 AI 交流群 8 微信入群二维码" width="400"></a>
+<a href="assets/wechat-group.webp?v=8"><img src="assets/wechat-group.webp?v=8" alt="Vincent 的 AI 交流群 8 微信入群二维码" width="400"></a>
 
 用微信扫一扫加入。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 

@@ -44,17 +44,17 @@ const shot = (file: string) => (
 // 3 列差速反向（配方卡参数：loop 12/9/14s，中列反向）；10 张卡片切片 4/3/3 分配，列间不复用
 export const buildColumns = (loops: [number, number, number]): TickerColumn[] => [
   {
-    items: ['card1.png', 'card2.png', 'card3.png', 'card10.png'].map(shot),
+    items: ['card1.png', 'card2.webp', 'card3.webp', 'card10.webp'].map(shot),
     durationInSeconds: loops[0],
     direction: -1,
   },
   {
-    items: ['card4.png', 'card5.png', 'card6.png'].map(shot),
+    items: ['card4.webp', 'card5.webp', 'card6.webp'].map(shot),
     durationInSeconds: loops[1],
     direction: 1,
   },
   {
-    items: ['card7.png', 'card8.png', 'card9.png'].map(shot),
+    items: ['card7.webp', 'card8.webp', 'card9.webp'].map(shot),
     durationInSeconds: loops[2],
     direction: -1,
   },

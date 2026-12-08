@@ -4,7 +4,7 @@
 // 与 template 的 PageCam 同款坐标数学，但自包含（仅依赖 remotion），
 // demo 复制进项目即可跑，不 import 本库。
 // 用法：
-//   <PageCam2D src="textures/live/projects-full.png" pageH={PAGE_H} keys={[
+//   <PageCam2D src="textures/live/projects-full.webp" pageH={PAGE_H} keys={[
 //     { frame: 0, cx: 960, cy: 540, zoom: 1 },
 //     { frame: 30, cx: 800, cy: 400, zoom: 1.6, rotY: 34, persp: 1200 },
 //   ]}>
@@ -27,7 +27,7 @@ export type CamKey2D = {
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 export const PageCam2D: React.FC<{
-  src: string; // staticFile 路径（如 textures/live/projects-full.png）
+  src: string; // staticFile 路径（如 textures/live/projects-full.webp）
   pageH: number;
   keys: CamKey2D[];
   children?: React.ReactNode;

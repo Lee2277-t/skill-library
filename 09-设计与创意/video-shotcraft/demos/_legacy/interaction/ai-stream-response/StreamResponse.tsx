@@ -7,7 +7,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from 'remotion';
-const backplate = staticFile('legacy-textures/agent-stream.jpg');
+const backplate = staticFile('legacy-textures/agent-stream.webp');
 
 const ROW_CUES = [42, 53, 63, 72, 80, 87, 93];
 const ROWS = [

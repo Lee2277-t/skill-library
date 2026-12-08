@@ -43,7 +43,7 @@
    "file": "references/themes/almanac.md",
    "photo": "muted",
    "pictured": "Workbench, Stage hero",
-   "picture": "references/themes/almanac.jpg"
+   "picture": "references/themes/almanac.webp"
   },
   {
    "name": "Arcade",
@@ -87,7 +87,7 @@
    "file": "references/themes/arcade.md",
    "photo": "tint accent",
    "pictured": "Marquee Hero, Stage hero",
-   "picture": "references/themes/arcade.jpg"
+   "picture": "references/themes/arcade.webp"
   },
   {
    "name": "Atelier",
@@ -137,7 +137,7 @@
    "file": "references/themes/atelier.md",
    "photo": "warm con=-6 vib=-10",
    "pictured": "Gallery Hang, Diffusion hero",
-   "picture": "references/themes/atelier.jpg"
+   "picture": "references/themes/atelier.webp"
   },
   {
    "name": "Bloom",
@@ -187,7 +187,7 @@
    "file": "references/themes/bloom.md",
    "photo": "warm exp=4",
    "pictured": "Workbench, Stage hero",
-   "picture": "references/themes/bloom.jpg"
+   "picture": "references/themes/bloom.webp"
   },
   {
    "name": "Blueprint",
@@ -234,7 +234,7 @@
    "file": "references/themes/blueprint.md",
    "photo": "duotone paper-3 ink con=30 exp=-10",
    "pictured": "Bento Grid, Poster hero",
-   "picture": "references/themes/blueprint.jpg"
+   "picture": "references/themes/blueprint.webp"
   },
   {
    "name": "Broadside",
@@ -280,7 +280,7 @@
    "file": "references/themes/broadside.md",
    "photo": "duotone ink paper con=20",
    "pictured": "Marquee Hero, Settled hero",
-   "picture": "references/themes/broadside.jpg"
+   "picture": "references/themes/broadside.webp"
   },
   {
    "name": "Brutal",
@@ -324,7 +324,7 @@
    "file": "references/themes/brutal.md",
    "photo": "duotone ink paper con=24",
    "pictured": "Marquee Hero, Poster hero",
-   "picture": "references/themes/brutal.jpg"
+   "picture": "references/themes/brutal.webp"
   },
   {
    "name": "Carnival",
@@ -368,7 +368,7 @@
    "file": "references/themes/carnival.md",
    "photo": "natural vib=20 con=10",
    "pictured": "Label and Ledger, Stage hero",
-   "picture": "references/themes/carnival.jpg"
+   "picture": "references/themes/carnival.webp"
   },
   {
    "name": "Cobalt",
@@ -413,7 +413,7 @@
    "file": "references/themes/cobalt.md",
    "photo": "duotone graphite paper",
    "pictured": "Feature Ledger, Field hero",
-   "picture": "references/themes/cobalt.jpg"
+   "picture": "references/themes/cobalt.webp"
   },
   {
    "name": "Console",
@@ -460,7 +460,7 @@
    "file": "references/themes/console.md",
    "photo": "duotone paper-3 ink",
    "pictured": "Audit Trail, Stage hero",
-   "picture": "references/themes/console.jpg"
+   "picture": "references/themes/console.webp"
   },
   {
    "name": "Coral",
@@ -505,7 +505,7 @@
    "file": "references/themes/coral.md",
    "photo": "muted sepia=8",
    "pictured": "Conversational FAQ, Desk hero",
-   "picture": "references/themes/coral.jpg"
+   "picture": "references/themes/coral.webp"
   },
   {
    "name": "Darkroom",
@@ -556,7 +556,7 @@
    "file": "references/themes/darkroom.md",
    "photo": "mono high=-20 shad=-12",
    "pictured": "Photographic, Poster hero",
-   "picture": "references/themes/darkroom.jpg"
+   "picture": "references/themes/darkroom.webp"
   },
   {
    "name": "Dose",
@@ -602,7 +602,7 @@
    "file": "references/themes/dose.md",
    "photo": "natural sat=-15 con=-6",
    "pictured": "Care Register, Organiser hero",
-   "picture": "references/themes/dose.jpg"
+   "picture": "references/themes/dose.webp"
   },
   {
    "name": "Dusk",
@@ -650,7 +650,7 @@
    "file": "references/themes/dusk.md",
    "photo": "natural con=4 vib=6",
    "pictured": "Narrative Workflow, Stage hero",
-   "picture": "references/themes/dusk.jpg"
+   "picture": "references/themes/dusk.webp"
   },
   {
    "name": "Editorial",
@@ -696,7 +696,7 @@
    "file": "references/themes/editorial.md",
    "photo": "natural sat=-10 con=4",
    "pictured": "Marquee Hero, Stage hero",
-   "picture": "references/themes/editorial.jpg"
+   "picture": "references/themes/editorial.webp"
   },
   {
    "name": "Formwork",
@@ -740,7 +740,7 @@
    "file": "references/themes/formwork.md",
    "photo": "natural sat=-100 con=35 exp=8",
    "pictured": "Site Board, Poster hero",
-   "picture": "references/themes/formwork.jpg"
+   "picture": "references/themes/formwork.webp"
   },
   {
    "name": "Furrow",
@@ -787,7 +787,7 @@
    "file": "references/themes/furrow.md",
    "photo": "natural con=8 sat=-6",
    "pictured": "Field Record, Map hero",
-   "picture": "references/themes/furrow.jpg"
+   "picture": "references/themes/furrow.webp"
   },
   {
    "name": "Garden",
@@ -835,7 +835,7 @@
    "file": "references/themes/garden.md",
    "photo": "natural con=6 sat=-6",
    "pictured": "Field Guide, Stage hero",
-   "picture": "references/themes/garden.jpg"
+   "picture": "references/themes/garden.webp"
   },
   {
    "name": "Grid",
@@ -881,7 +881,7 @@
    "file": "references/themes/grid.md",
    "photo": "duotone ink paper-2 con=12",
    "pictured": "Poster Sequence, Poster hero",
-   "picture": "references/themes/grid.jpg"
+   "picture": "references/themes/grid.webp"
   },
   {
    "name": "Halftone",
@@ -927,7 +927,7 @@
    "file": "references/themes/halftone.md",
    "photo": "natural vib=25 sat=10 con=6",
    "pictured": "Back of the Can, Settled hero",
-   "picture": "references/themes/halftone.jpg"
+   "picture": "references/themes/halftone.webp"
   },
   {
    "name": "Hedgerow",
@@ -973,7 +973,7 @@
    "file": "references/themes/hedgerow.md",
    "photo": "natural sat=-10 con=8 exp=-8",
    "pictured": "Field Guide, Poster hero",
-   "picture": "references/themes/hedgerow.jpg"
+   "picture": "references/themes/hedgerow.webp"
   },
   {
    "name": "Hum",
@@ -1019,7 +1019,7 @@
    "file": "references/themes/hum.md",
    "photo": "natural vib=12 exp=4",
    "pictured": "Workbench, Settled hero",
-   "picture": "references/themes/hum.jpg"
+   "picture": "references/themes/hum.webp"
   },
   {
    "name": "Ink",
@@ -1063,7 +1063,7 @@
    "file": "references/themes/ink.md",
    "photo": "muted",
    "pictured": "Catalogue, Settled hero",
-   "picture": "references/themes/ink.jpg"
+   "picture": "references/themes/ink.webp"
   },
   {
    "name": "Kiln",
@@ -1107,7 +1107,7 @@
    "file": "references/themes/kiln.md",
    "photo": "warm sepia=50 sat=-12 con=8 exp=-6",
    "pictured": "Workbench, Stage hero",
-   "picture": "references/themes/kiln.jpg"
+   "picture": "references/themes/kiln.webp"
   },
   {
    "name": "Loom",
@@ -1152,7 +1152,7 @@
    "file": "references/themes/loom.md",
    "photo": "natural sat=-12 con=-4",
    "pictured": "Narrative Workflow, Poster hero",
-   "picture": "references/themes/loom.jpg"
+   "picture": "references/themes/loom.webp"
   },
   {
    "name": "Lumen",
@@ -1197,7 +1197,7 @@
    "file": "references/themes/lumen.md",
    "photo": "duotone paper ink-2",
    "pictured": "Map / Diagram, Settled hero",
-   "picture": "references/themes/lumen.jpg"
+   "picture": "references/themes/lumen.webp"
   },
   {
    "name": "Manifesto",
@@ -1243,7 +1243,7 @@
    "file": "references/themes/manifesto.md",
    "photo": "duotone paper ink con=24",
    "pictured": "Manifesto, Ledge hero",
-   "picture": "references/themes/manifesto.jpg"
+   "picture": "references/themes/manifesto.webp"
   },
   {
    "name": "Midnight",
@@ -1291,7 +1291,7 @@
    "file": "references/themes/midnight.md",
    "photo": "duotone paper ink-2",
    "pictured": "Narrative Workflow, Settled hero",
-   "picture": "references/themes/midnight.jpg"
+   "picture": "references/themes/midnight.webp"
   },
   {
    "name": "Newsprint",
@@ -1335,7 +1335,7 @@
    "file": "references/themes/newsprint.md",
    "photo": "mono",
    "pictured": "Broadsheet Front, Stage hero",
-   "picture": "references/themes/newsprint.jpg"
+   "picture": "references/themes/newsprint.webp"
   },
   {
    "name": "Overprint",
@@ -1381,7 +1381,7 @@
    "file": "references/themes/overprint.md",
    "photo": "mono con=30",
    "pictured": "Marquee Hero, Poster hero",
-   "picture": "references/themes/overprint.jpg"
+   "picture": "references/themes/overprint.webp"
   },
   {
    "name": "Paste-up",
@@ -1428,7 +1428,7 @@
    "file": "references/themes/pasteup.md",
    "photo": "mono con=45",
    "pictured": "Bento Grid, Stage hero",
-   "picture": "references/themes/pasteup.jpg"
+   "picture": "references/themes/pasteup.webp"
   },
   {
    "name": "Piste",
@@ -1472,7 +1472,7 @@
    "file": "references/themes/piste.md",
    "photo": "natural con=10 vib=15",
    "pictured": "Morning Report, Poster hero",
-   "picture": "references/themes/piste.jpg"
+   "picture": "references/themes/piste.webp"
   },
   {
    "name": "Refract",
@@ -1522,7 +1522,7 @@
    "file": "references/themes/refract.md",
    "photo": "natural con=3 exp=4",
    "pictured": "Timetable-led, Stage hero",
-   "picture": "references/themes/refract.jpg"
+   "picture": "references/themes/refract.webp"
   },
   {
    "name": "Ribbon",
@@ -1567,7 +1567,7 @@
    "file": "references/themes/ribbon.md",
    "photo": "muted sepia=14",
    "pictured": "Night Notes, Stage hero, in the two-in-the-morning colourway",
-   "picture": "references/themes/ribbon.jpg"
+   "picture": "references/themes/ribbon.webp"
   },
   {
    "name": "Rim",
@@ -1611,7 +1611,7 @@
    "file": "references/themes/rim.md",
    "photo": "natural sat=-20 con=10",
    "pictured": "Map / Diagram, Ledge hero",
-   "picture": "references/themes/rim.jpg"
+   "picture": "references/themes/rim.webp"
   },
   {
    "name": "Riso",
@@ -1652,7 +1652,7 @@
    "file": "references/themes/riso.md",
    "photo": "duotone ink paper-2 con=14",
    "pictured": "Job Sheet, Stage hero",
-   "picture": "references/themes/riso.jpg"
+   "picture": "references/themes/riso.webp"
   },
   {
    "name": "Solstice",
@@ -1698,7 +1698,7 @@
    "file": "references/themes/solstice.md",
    "photo": "warm high=-12",
    "pictured": "Midsummer, Stage hero",
-   "picture": "references/themes/solstice.jpg"
+   "picture": "references/themes/solstice.webp"
   },
   {
    "name": "Specimen",
@@ -1740,7 +1740,7 @@
    "file": "references/themes/specimen.md",
    "photo": "duotone ink paper con=8",
    "pictured": "Specimen Book, Poster hero",
-   "picture": "references/themes/specimen.jpg"
+   "picture": "references/themes/specimen.webp"
   },
   {
    "name": "Spore",
@@ -1785,7 +1785,7 @@
    "file": "references/themes/spore.md",
    "photo": "warm con=6 exp=-4",
    "pictured": "Photographic, Stage hero",
-   "picture": "references/themes/spore.jpg"
+   "picture": "references/themes/spore.webp"
   },
   {
    "name": "Sport",
@@ -1829,7 +1829,7 @@
    "file": "references/themes/sport.md",
    "photo": "duotone ink paper con=20",
    "pictured": "Stat-Led, Poster hero",
-   "picture": "references/themes/sport.jpg"
+   "picture": "references/themes/sport.webp"
   },
   {
    "name": "Squeeze",
@@ -1873,7 +1873,7 @@
    "file": "references/themes/squeeze.md",
    "photo": "natural vib=12 con=4",
    "pictured": "Bento Grid, Stage hero",
-   "picture": "references/themes/squeeze.jpg"
+   "picture": "references/themes/squeeze.webp"
   },
   {
    "name": "Sticker",
@@ -1918,7 +1918,7 @@
    "file": "references/themes/sticker.md",
    "photo": "natural vib=15 con=5",
    "pictured": "Bento Grid, Stage hero",
-   "picture": "references/themes/sticker.jpg"
+   "picture": "references/themes/sticker.webp"
   },
   {
    "name": "Studio",
@@ -1959,7 +1959,7 @@
    "file": "references/themes/studio.md",
    "photo": "natural",
    "pictured": "Portfolio Index, Ledge hero",
-   "picture": "references/themes/studio.jpg"
+   "picture": "references/themes/studio.webp"
   },
   {
    "name": "Terminal",
@@ -2003,7 +2003,7 @@
    "file": "references/themes/terminal.md",
    "photo": "duotone paper accent con=20",
    "pictured": "Session, Split hero",
-   "picture": "references/themes/terminal.jpg"
+   "picture": "references/themes/terminal.webp"
   },
   {
    "name": "Terrazzo",
@@ -2049,7 +2049,7 @@
    "file": "references/themes/terrazzo.md",
    "photo": "natural con=4",
    "pictured": "Sample Drawer, Ledge hero",
-   "picture": "references/themes/terrazzo.jpg"
+   "picture": "references/themes/terrazzo.webp"
   },
   {
    "name": "Ultraviolet",
@@ -2093,7 +2093,7 @@
    "file": "references/themes/ultraviolet.md",
    "photo": "tint accent con=10",
    "pictured": "Workbench, Stage hero, in the night colourway",
-   "picture": "references/themes/ultraviolet.jpg"
+   "picture": "references/themes/ultraviolet.webp"
   },
   {
    "name": "Vantage",
@@ -2141,7 +2141,7 @@
    "file": "references/themes/vantage.md",
    "photo": "muted con=6 sat=-20",
    "pictured": "Feature Ledger, Stage hero",
-   "picture": "references/themes/vantage.jpg"
+   "picture": "references/themes/vantage.webp"
   },
   {
    "name": "Vellum",
@@ -2187,7 +2187,7 @@
    "file": "references/themes/vellum.md",
    "photo": "warm con=6",
    "pictured": "Trade Ledger, Poster hero",
-   "picture": "references/themes/vellum.jpg"
+   "picture": "references/themes/vellum.webp"
   },
   {
    "name": "Wayfind",
@@ -2238,7 +2238,7 @@
    "file": "references/themes/wayfind.md",
    "photo": "natural sat=-12 con=10",
    "pictured": "Station Sequence, Stage hero",
-   "picture": "references/themes/wayfind.jpg"
+   "picture": "references/themes/wayfind.webp"
   },
   {
    "name": "Werkstatt",
@@ -2282,7 +2282,7 @@
    "file": "references/themes/werkstatt.md",
    "photo": "mono",
    "pictured": "Catalogue, Settled hero",
-   "picture": "references/themes/werkstatt.jpg"
+   "picture": "references/themes/werkstatt.webp"
   }
  ]
 }

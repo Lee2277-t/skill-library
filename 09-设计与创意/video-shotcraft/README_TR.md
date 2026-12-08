@@ -55,7 +55,7 @@ Bu bir yapay zeka video üreticisi değildir. Her kare, kendi ekran görüntüle
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA logosu"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.webp" width="200" alt="APINEBULA logosu"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -65,7 +65,7 @@ Bu bir yapay zeka video üreticisi değildir. Her kare, kendi ekran görüntüle
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="OpenLux logosu"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.webp" width="168" alt="OpenLux logosu"></a><br>
   <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
@@ -156,7 +156,7 @@ Her kart `references/shots/<kategori>/<kart>.md` altında, Remotion uygulaması 
 
 Teslimattan sonra skill tarayıcınızda CapCut tarzı bir düzenleyici açar (`node workbench/scripts/open.mjs <proje>`). Film; çekim, geçiş, altyazı ve SFX kanallarına tam olarak kurgulandığı gibi ayrılır. Herhangi bir çekimi seçip metnini, yazı boyutunu ve renklerini düzenleyin, klipleri taşıyın, kırpın veya hız rampası ekleyin, kitaplıktaki 150 çekimden istediğinizi sürükleyin ve Remotion ile dışa aktarın. Önizleme ve render kare kare özdeştir.
 
-![Motion Workbench](workbench/docs/overview.png)
+![Motion Workbench](workbench/docs/overview.webp)
 
 [Workbench kılavuzu, ekran görüntülü tüm paneller](workbench/GUIDE.md) (Çince) ·
 [Entegrasyon sözleşmesi](references/workbench.md)
@@ -265,7 +265,7 @@ Bu proje işinize yaradıysa bir kahve ısmarlayarak geliştirme ve bakımına d
 
 Ko-fi üzerinden kart veya PayPal ile tek seferlik destek verebilirsiniz. Çin anakarasındaysanız aşağıdaki WeChat QR kodunu kullanabilirsiniz:
 
-<img src="assets/wechat-sponsor.jpg" alt="WeChat sponsorluk QR kodu" width="280">
+<img src="assets/wechat-sponsor.webp" alt="WeChat sponsorluk QR kodu" width="280">
 
 Destek tamamen isteğe bağlıdır; yıldız vermek, geri bildirim paylaşmak ve projeyi duyurmak da aynı derecede değerlidir. Sponsorluk bu projenin lisans koşullarını değiştirmez.
 
@@ -293,7 +293,7 @@ Destek tamamen isteğe bağlıdır; yıldız vermek, geri bildirim paylaşmak ve
 
 Yapay zeka uygulamaları, kodlama ve video üretimi hakkında sohbet etmek için “Vincent 的 AI 交流群 8” grubuna katılın.
 
-<a href="assets/wechat-group.png?v=8"><img src="assets/wechat-group.png?v=8" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
+<a href="assets/wechat-group.webp?v=8"><img src="assets/wechat-group.webp?v=8" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
 
 Katılmak için WeChat ile tarayın. Telefonda görseli kaydedip WeChat'in Tara özelliğinde albümünüzden seçebilirsiniz.
 

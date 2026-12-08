@@ -35,7 +35,7 @@ const CUES = [12, 22, 31, 39, 46];
 const FLY = 12;
 // 下落：起步慢、末段仍带速度砸进槽位（终点斜率≈1.25），由 press 回弹吸收冲击
 const FLY_EASE = Easing.bezier(0.5, 0, 0.8, 0.75);
-const detailSrc = staticFile('textures/live/detail-full.png');
+const detailSrc = staticFile('textures/live/detail-full.webp');
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 const airOf = (frame: number, cue: number) => 1 - interpolate(frame, [cue, cue + FLY], [0, 1], { ...clamp, easing: FLY_EASE });
@@ -45,7 +45,7 @@ export const RowEmbed: React.FC = () => {
 
   return (
     <AbsoluteFill>
-      <PageCam2D src="textures/live/detail-full.png" pageH={DETAIL_H} keys={DETAIL_CAM} bg={PAGE_BG}>
+      <PageCam2D src="textures/live/detail-full.webp" pageH={DETAIL_H} keys={DETAIL_CAM} bg={PAGE_BG}>
         {rows.map((r, i) => {
           const cue = CUES[i];
           const land = cue + FLY;

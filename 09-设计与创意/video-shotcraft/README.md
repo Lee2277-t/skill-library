@@ -63,7 +63,7 @@ sharp, on-brand and fully editable.
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA logo"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.webp" width="200" alt="APINEBULA logo"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -73,7 +73,7 @@ sharp, on-brand and fully editable.
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="OpenLux logo"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.webp" width="168" alt="OpenLux logo"></a><br>
   <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
@@ -169,7 +169,7 @@ After delivery the skill opens a CapCut-style editor in your browser
 exactly as authored. Select any shot to edit its copy, font sizes and colours, move, trim or speed-ramp clips,
 drag in any of the 150 library shots, then export with Remotion. Preview and render are frame-identical.
 
-![Motion Workbench](workbench/docs/overview.png)
+![Motion Workbench](workbench/docs/overview.webp)
 
 [Workbench guide, every panel with screenshots](workbench/GUIDE.md) (Chinese) ·
 [Integration contract](references/workbench.md)
@@ -308,7 +308,7 @@ If this project helped you, you're welcome to buy me a coffee and support its co
 
 One-time tip on Ko-fi with a card or PayPal. In mainland China? Use WeChat below:
 
-<img src="assets/wechat-sponsor.jpg" alt="WeChat sponsorship QR code" width="280">
+<img src="assets/wechat-sponsor.webp" alt="WeChat sponsorship QR code" width="280">
 
 Scan with WeChat; any amount is appreciated. On a phone, save the image and select it from your album in WeChat's Scan feature.
 
@@ -338,7 +338,7 @@ Sponsorship is entirely optional. Stars, feedback, and sharing are just as welco
 
 Join “Vincent 的 AI 交流群 8” to chat about AI applications, coding, and video creation.
 
-<a href="assets/wechat-group.png?v=8"><img src="assets/wechat-group.png?v=8" alt="Vincent’s AI WeChat community QR code" width="400"></a>
+<a href="assets/wechat-group.webp?v=8"><img src="assets/wechat-group.webp?v=8" alt="Vincent’s AI WeChat community QR code" width="400"></a>
 
 Scan with WeChat to join. On a phone, save the image, then open WeChat’s Scan feature and select it from your album.
 

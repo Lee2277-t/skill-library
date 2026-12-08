@@ -29,13 +29,13 @@ export const SceneDetail: React.FC<SceneDetailProps> = (props) => {
   const paperStyle = theme.id === 'ink-press';
   const paint = (css: string) => themePaint(theme, css);
   const asset = (src: string) => themeAsset(theme, src);
-  const detailSrc = asset('textures/live/detail-full.png');
+  const detailSrc = asset('textures/live/detail-full.webp');
   const { accent } = { ...sceneDefaults(theme, 'macro', SCENE_DETAIL_DEFAULTS), ...props };
   const frame = useCurrentFrame();
   const df = frame;
 
   return (
-    <PageCam src="textures/live/detail-full.png" pageH={DETAIL_H} keys={DETAIL_CAM} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
+    <PageCam src="textures/live/detail-full.webp" pageH={DETAIL_H} keys={DETAIL_CAM} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
       {/* research-question rows fly in from the air and embed into their slots.
           Cue table 12+i*9: last row lands 12+36+12=60, amber seam done 68 ≤ 70. */}
       {rows.map((r, i) => {

@@ -39,7 +39,7 @@ const Scene: React.FC = () => {
       {/* A 景：同一页的上半部（网格区） */}
       <div style={{ position: 'absolute', opacity: 1 - aOut, filter: `blur(${aBlur}px)`, transform: `translateX(${-aDrift}px)` }}>
         <Img
-          src={staticFile('legacy-textures/projects-full.png')}
+          src={staticFile('legacy-textures/projects-full.webp')}
           style={{ position: 'absolute', left: 0, top: A_VIEW_Y, width: 1920, height: PAGE_H }}
         />
       </div>
@@ -47,7 +47,7 @@ const Scene: React.FC = () => {
       {/* B 景（上层）：同一页的下半部（sections 区），交叉窗口内收焦 */}
       <div style={{ position: 'absolute', opacity: bIn, filter: `blur(${bBlur}px)`, transform: `translateX(${bDrift}px)` }}>
         <Img
-          src={staticFile('legacy-textures/projects-full.png')}
+          src={staticFile('legacy-textures/projects-full.webp')}
           style={{ position: 'absolute', left: 0, top: B_VIEW_Y, width: 1920, height: PAGE_H }}
         />
       </div>

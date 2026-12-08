@@ -23,13 +23,13 @@ const Scene: React.FC = () => {
       <div style={{ position: 'absolute', transform: `translateX(${-dx}px)` }}>
         {/* A 景：项目板全满 */}
         <Img
-          src={staticFile('legacy-textures/projects-full.png')}
+          src={staticFile('legacy-textures/projects-full.webp')}
           style={{ position: 'absolute', left: 0, top: VIEW_Y, width: 1920 }}
         />
         {/* 缝隙纸色空场 960px——甩动中段一晃而过，全糊 */}
         {/* B 景：同页底部 section（PERCEPTION & SENSING 区），换景可辨且内容饱满 */}
         <Img
-          src={staticFile('legacy-textures/projects-full.png')}
+          src={staticFile('legacy-textures/projects-full.webp')}
           style={{ position: 'absolute', left: SWING, top: -666, width: 1920 }}
         />
       </div>

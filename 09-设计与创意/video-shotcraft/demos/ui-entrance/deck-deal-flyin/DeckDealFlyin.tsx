@@ -185,7 +185,7 @@ export const DeckDealFlyin: React.FC = () => {
                 boxShadow: '0 0 0 1px rgba(255,255,255,0.08), 0 60px 160px rgba(0,0,0,0.7), 0 12px 40px rgba(0,0,0,0.5)',
               }}
             >
-              <Img src={staticFile('textures/live/projects-empty.png')} style={{ position: 'absolute', left: -BOARD.x, top: 0, width: 1920, height: PAGE_H }} />
+              <Img src={staticFile('textures/live/projects-empty.webp')} style={{ position: 'absolute', left: -BOARD.x, top: 0, width: 1920, height: PAGE_H }} />
               {/* 纸面延长段的分区小标（与截图同款排版：大写字距 + 计数） */}
               <div style={{ position: 'absolute', left: 408 - BOARD.x, top: PAGE_H + 6, width: 1104, height: 1, background: 'rgba(60,45,30,0.08)' }} />
               {/* 板面暗层：开场整块板在暗处，灯从牌堆处亮开（柔边光圈） */}

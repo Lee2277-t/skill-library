@@ -67,7 +67,7 @@
         "堆积"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/A1_字雨.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/A1_字雨.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/A1_字雨.webp"
     },
     {
       "id": "A2",
@@ -97,7 +97,7 @@
         "跟节拍"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/A3_大字冲击.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/A3_大字冲击.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/A3_大字冲击.webp"
     },
     {
       "id": "A4",
@@ -112,7 +112,7 @@
         "往里钻"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/A4_字的隧道.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/A4_字的隧道.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/A4_字的隧道.webp"
     },
     {
       "id": "A5",
@@ -142,7 +142,7 @@
         "风"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.webp"
     },
     {
       "id": "B2",
@@ -172,7 +172,7 @@
         "散开"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.webp"
     },
     {
       "id": "B4",
@@ -247,7 +247,7 @@
         "起伏"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.webp"
     },
     {
       "id": "C4",
@@ -277,7 +277,7 @@
         "虚化灯光"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/D1_雨窗.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/D1_雨窗.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/D1_雨窗.webp"
     },
     {
       "id": "D2",
@@ -367,7 +367,7 @@
         "像素"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/E3_字符画.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/E3_字符画.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/E3_字符画.webp"
     },
     {
       "id": "F1",
@@ -427,7 +427,7 @@
         "漏光"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/G1_老胶片.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/G1_老胶片.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/G1_老胶片.webp"
     },
     {
       "id": "G2",
@@ -442,7 +442,7 @@
         "干扰"
       ],
       "file": "assets/library/风格提示词/A-G_代码样片/G2_信号故障.md",
-      "image": "assets/library/风格提示词/A-G_代码样片/G2_信号故障.jpg"
+      "image": "assets/library/风格提示词/A-G_代码样片/G2_信号故障.webp"
     },
     {
       "id": "M1",
@@ -453,7 +453,7 @@
       "fit": "讲概念、讲原理的段落。比如\"大语言模型是大脑，Harness 是手脚\"。",
       "tags": [],
       "file": "assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.md",
-      "image": "assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.jpg"
+      "image": "assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.webp"
     },
     {
       "id": "M2",
@@ -1355,7 +1355,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/Z_中国风/Z5_剪纸.md",
-      "image": "assets/library/风格提示词/Z_中国风/Z5_剪纸.jpg"
+      "image": "assets/library/风格提示词/Z_中国风/Z5_剪纸.webp"
     },
     {
       "id": "Z6",
@@ -1476,7 +1476,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.md",
-      "image": "assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.jpg"
+      "image": "assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.webp"
     },
     {
       "id": "H2",
@@ -1608,7 +1608,7 @@
       "fit": "不开声音也能看懂，适合竖屏版",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.webp"
     },
     {
       "id": "L2",
@@ -1630,7 +1630,7 @@
       "fit": "对比、倒计时，比如\"三个月\"",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.webp"
     },
     {
       "id": "L4",
@@ -1641,7 +1641,7 @@
       "fit": "时间过去、城市节奏",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.webp"
     },
     {
       "id": "L5",
@@ -1652,7 +1652,7 @@
       "fit": "几个来源对到一条时间线上，科普里讲来龙去脉",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.webp"
     },
     {
       "id": "L6",
@@ -1674,7 +1674,7 @@
       "fit": "定格、画线讲解，拆一个瞬间",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.webp"
     },
     {
       "id": "L8",
@@ -1696,7 +1696,7 @@
       "fit": "讲地点、范围",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.webp"
     },
     {
       "id": "L10",
@@ -1718,7 +1718,7 @@
       "fit": "科技感，\"扫一遍\"",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.webp"
     },
     {
       "id": "L12",
@@ -1729,7 +1729,7 @@
       "fit": "把数据投到白色模型上",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.webp"
     },
     {
       "id": "L13",
@@ -1762,7 +1762,7 @@
       "fit": "一层层放大，讲眼睛、神经这类感知科普很合适",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.webp"
     },
     {
       "id": "L16",
@@ -1784,7 +1784,7 @@
       "fit": "温暖、童年、回忆",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.webp"
     },
     {
       "id": "L18",
@@ -1795,7 +1795,7 @@
       "fit": "情绪段，温柔",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.webp"
     },
     {
       "id": "L19",
@@ -1817,7 +1817,7 @@
       "fit": "浓烈的情绪",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.webp"
     },
     {
       "id": "L21",
@@ -1883,7 +1883,7 @@
       "fit": "年味、中国风",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.webp"
     },
     {
       "id": "L27",
@@ -1905,7 +1905,7 @@
       "fit": "杂志感、潮",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.webp"
     },
     {
       "id": "L29",
@@ -1916,7 +1916,7 @@
       "fit": "揭秘、档案",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.webp"
     },
     {
       "id": "L30",
@@ -1927,7 +1927,7 @@
       "fit": "粗犷、有力量",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.webp"
     },
     {
       "id": "L31",
@@ -1938,7 +1938,7 @@
       "fit": "精细，像老科普书插图",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.webp"
     },
     {
       "id": "L32",
@@ -1949,7 +1949,7 @@
       "fit": "海报、标题、封面",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.webp"
     },
     {
       "id": "L33",
@@ -2004,7 +2004,7 @@
       "fit": "光、庄重",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.webp"
     },
     {
       "id": "L38",
@@ -2026,7 +2026,7 @@
       "fit": "讲代码、讲 AI，和样片库 E3 字符画一起看",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.webp"
     },
     {
       "id": "L40",
@@ -2114,7 +2114,7 @@
       "fit": "轻松搞笑",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.webp"
     },
     {
       "id": "L48",
@@ -2136,7 +2136,7 @@
       "fit": "学习像打怪升级",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.webp"
     },
     {
       "id": "L50",
@@ -2158,7 +2158,7 @@
       "fit": "快节奏，一连串小场景",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.webp"
     },
     {
       "id": "L52",
@@ -2180,7 +2180,7 @@
       "fit": "字幕卡、怀旧",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.webp"
     },
     {
       "id": "L54",
@@ -2213,7 +2213,7 @@
       "fit": "翻书讲故事",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.webp"
     },
     {
       "id": "L57",
@@ -2224,7 +2224,7 @@
       "fit": "小人国，俯看日常生活",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.webp"
     },
     {
       "id": "L58",
@@ -2246,7 +2246,7 @@
       "fit": "高级的产品感",
       "tags": [],
       "file": "assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.md",
-      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.jpg"
+      "image": "assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.webp"
     },
     {
       "id": "V1",
@@ -2763,7 +2763,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.webp"
     },
     {
       "id": "R2",
@@ -2774,7 +2774,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.webp"
     },
     {
       "id": "R3",
@@ -2785,7 +2785,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.webp"
     },
     {
       "id": "R4",
@@ -2796,7 +2796,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.webp"
     },
     {
       "id": "R5",
@@ -2807,7 +2807,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.webp"
     },
     {
       "id": "R6",
@@ -2818,7 +2818,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.webp"
     },
     {
       "id": "R7",
@@ -2829,7 +2829,7 @@
       "fit": "",
       "tags": [],
       "file": "assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.md",
-      "image": "assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.jpg"
+      "image": "assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.webp"
     },
     {
       "id": "O1",
@@ -2855,7 +2855,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.webp"
     },
     {
       "id": "O3",
@@ -2868,7 +2868,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.webp"
     },
     {
       "id": "O4",
@@ -2894,7 +2894,7 @@
         "3D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.webp"
     },
     {
       "id": "O6",
@@ -2907,7 +2907,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.webp"
     },
     {
       "id": "O7",
@@ -2920,7 +2920,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.webp"
     },
     {
       "id": "O8",
@@ -2933,7 +2933,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.webp"
     },
     {
       "id": "O9",
@@ -2946,7 +2946,7 @@
         "3D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.webp"
     },
     {
       "id": "O10",
@@ -2959,7 +2959,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.webp"
     },
     {
       "id": "O11",
@@ -2972,7 +2972,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.webp"
     },
     {
       "id": "O12",
@@ -2985,7 +2985,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.webp"
     },
     {
       "id": "O13",
@@ -2998,7 +2998,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.webp"
     },
     {
       "id": "O14",
@@ -3011,7 +3011,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.webp"
     },
     {
       "id": "O15",
@@ -3024,7 +3024,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.webp"
     },
     {
       "id": "O16",
@@ -3050,7 +3050,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.webp"
     },
     {
       "id": "O18",
@@ -3063,7 +3063,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.webp"
     },
     {
       "id": "O19",
@@ -3076,7 +3076,7 @@
         "2.5D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.webp"
     },
     {
       "id": "O20",
@@ -3089,7 +3089,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.webp"
     },
     {
       "id": "O21",
@@ -3115,7 +3115,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.webp"
     },
     {
       "id": "O23",
@@ -3128,7 +3128,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.webp"
     },
     {
       "id": "O24",
@@ -3141,7 +3141,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.webp"
     },
     {
       "id": "O25",
@@ -3154,7 +3154,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.webp"
     },
     {
       "id": "O26",
@@ -3167,7 +3167,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.webp"
     },
     {
       "id": "O27",
@@ -3180,7 +3180,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.webp"
     },
     {
       "id": "O28",
@@ -3206,7 +3206,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.webp"
     },
     {
       "id": "O30",
@@ -3219,7 +3219,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.webp"
     },
     {
       "id": "O31",
@@ -3232,7 +3232,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.webp"
     },
     {
       "id": "O32",
@@ -3245,7 +3245,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.webp"
     },
     {
       "id": "O33",
@@ -3258,7 +3258,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.webp"
     },
     {
       "id": "O34",
@@ -3271,7 +3271,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.webp"
     },
     {
       "id": "O35",
@@ -3284,7 +3284,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.webp"
     },
     {
       "id": "O36",
@@ -3297,7 +3297,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.webp"
     },
     {
       "id": "O37",
@@ -3310,7 +3310,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.webp"
     },
     {
       "id": "O38",
@@ -3323,7 +3323,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.webp"
     },
     {
       "id": "O39",
@@ -3349,7 +3349,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.webp"
     },
     {
       "id": "O41",
@@ -3362,7 +3362,7 @@
         "2.5D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.webp"
     },
     {
       "id": "O42",
@@ -3375,7 +3375,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.webp"
     },
     {
       "id": "O43",
@@ -3388,7 +3388,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.webp"
     },
     {
       "id": "O44",
@@ -3401,7 +3401,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.webp"
     },
     {
       "id": "O45",
@@ -3427,7 +3427,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.webp"
     },
     {
       "id": "O47",
@@ -3466,7 +3466,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.webp"
     },
     {
       "id": "O50",
@@ -3479,7 +3479,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.webp"
     },
     {
       "id": "O51",
@@ -3505,7 +3505,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.webp"
     },
     {
       "id": "O53",
@@ -3518,7 +3518,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O53_普通人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O53_普通人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O53_普通人.webp"
     },
     {
       "id": "O54",
@@ -3531,7 +3531,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.webp"
     },
     {
       "id": "O55",
@@ -3544,7 +3544,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.webp"
     },
     {
       "id": "O56",
@@ -3570,7 +3570,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.webp"
     },
     {
       "id": "O58",
@@ -3596,7 +3596,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O59_野战排.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O59_野战排.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O59_野战排.webp"
     },
     {
       "id": "O60",
@@ -3609,7 +3609,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.webp"
     },
     {
       "id": "O61",
@@ -3622,7 +3622,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O61_雨人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O61_雨人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O61_雨人.webp"
     },
     {
       "id": "O62",
@@ -3635,7 +3635,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.webp"
     },
     {
       "id": "O63",
@@ -3661,7 +3661,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.webp"
     },
     {
       "id": "O65",
@@ -3687,7 +3687,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.webp"
     },
     {
       "id": "O67",
@@ -3713,7 +3713,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.webp"
     },
     {
       "id": "O69",
@@ -3726,7 +3726,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.webp"
     },
     {
       "id": "O70",
@@ -3739,7 +3739,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.webp"
     },
     {
       "id": "O71",
@@ -3765,7 +3765,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.webp"
     },
     {
       "id": "O73",
@@ -3778,7 +3778,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.webp"
     },
     {
       "id": "O74",
@@ -3804,7 +3804,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.webp"
     },
     {
       "id": "O76",
@@ -3830,7 +3830,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.webp"
     },
     {
       "id": "O78",
@@ -3843,7 +3843,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O78_撞车.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O78_撞车.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O78_撞车.webp"
     },
     {
       "id": "O79",
@@ -3856,7 +3856,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.webp"
     },
     {
       "id": "O80",
@@ -3882,7 +3882,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.webp"
     },
     {
       "id": "O82",
@@ -3895,7 +3895,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.webp"
     },
     {
       "id": "O83",
@@ -3921,7 +3921,7 @@
         "2D·B&W"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.webp"
     },
     {
       "id": "O85",
@@ -3934,7 +3934,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.webp"
     },
     {
       "id": "O86",
@@ -3973,7 +3973,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.webp"
     },
     {
       "id": "O89",
@@ -4012,7 +4012,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.webp"
     },
     {
       "id": "O92",
@@ -4051,7 +4051,7 @@
         "2D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.webp"
     },
     {
       "id": "O95",
@@ -4103,7 +4103,7 @@
         "3D"
       ],
       "file": "assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.md",
-      "image": "assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.jpg"
+      "image": "assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.webp"
     }
   ]
 }

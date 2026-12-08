@@ -2,7 +2,7 @@
 
 ## APINEBULA
 
-`apinebula.png` is the unmodified white-background sponsor image supplied by
+`apinebula.webp` is the unmodified white-background sponsor image supplied by
 the project maintainer on 2026-11-17. The Simplified Chinese description is
 based on the supplied document `文字素材与链接11.17.docx`; the English,
 Traditional Chinese, Japanese and Russian descriptions are translations.
@@ -18,7 +18,7 @@ by this repository's Apache-2.0 license.
 
 ## OpenLux
 
-`openlux.png` uses the symbol-only logo supplied by the project maintainer,
+`openlux.webp` uses the symbol-only logo supplied by the project maintainer,
 with transparent padding below the symbol for README spacing.
 The English description uses the supplied sponsor copy, with translations
 in the Simplified Chinese, Traditional Chinese, Japanese, and Russian READMEs.
@@ -29,7 +29,7 @@ Apache-2.0 license.
 
 ## APIMart
 
-`apimart.png` is the sponsor image supplied by the project maintainer on
+`apimart.webp` is the sponsor image supplied by the project maintainer on
 2026-10-16. The English and Chinese sponsor descriptions in the root READMEs
 use the supplied copy, with registration links pointing to
 [APIMart](https://go.apimart.ai/tw-video-shotcraft).
@@ -50,7 +50,7 @@ by this repository's Apache-2.0 license.
 
 ## PackyCode
 
-`packycode.png` is the white-background PackyCode logo supplied in the
+`packycode.webp` is the white-background PackyCode logo supplied in the
 [PackyAPI material sheet](https://packymellc.feishu.cn/wiki/O6UDwDJgHigKwskI43ucRh8Hn5N).
 The English and Chinese sponsor descriptions in the root READMEs are based on
 the same sheet; the Japanese description is a translation.

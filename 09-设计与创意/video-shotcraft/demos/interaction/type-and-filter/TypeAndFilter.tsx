@@ -4,7 +4,7 @@
 // 相机移到搜索框，逐字符打字（3f/字符，光标常亮→闪烁），打完留一口气（11f），
 // 25 张非目标卡按阅读序错峰淡出+下沉，目标卡滑到首行槽位（途中浮起+阴影变宽），
 // 双圈强调色 ripple 点击确认 + 3px 描边 + 辉光，相机 16f 推进 zoom 2.2 交棒。
-// 网格卡用真实纹理裁片（复用 projects-empty.png 里已有的卡），nano-lab 目标卡
+// 网格卡用真实纹理裁片（复用 projects-empty.webp 里已有的卡），nano-lab 目标卡
 // 过滤后滑到首行槽位。缺的 float-* 小块用纯色占位，不影响动效读感。
 // 质感升级：相机跟着动作走——打字段贴近搜索框（zoom 2.0，输入字有效字高 ≈30px，读得清），
 // 打完的那口气里拉开到满幅全景（zoom 1.0，页面铺满画框，不再露出页面外的空白带与页眉断边），
@@ -110,7 +110,7 @@ export const TypeAndFilter: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: PAPER }}>
-      <PageCam2D src="textures/live/projects-empty.png" pageH={PAGE_H} keys={CAM_KEYS} bg={PAPER}>
+      <PageCam2D src="textures/live/projects-empty.webp" pageH={PAGE_H} keys={CAM_KEYS} bg={PAPER}>
         {/* ---- 25 non-target cards: staggered fade+sink on filter ---- */}
         {cards.map((c, i) => {
           if (i === nanoIdx) return null;

@@ -61,7 +61,7 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="Логотип APINEBULA"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.webp" width="200" alt="Логотип APINEBULA"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="Логотип OpenLux"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.webp" width="168" alt="Логотип OpenLux"></a><br>
   <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
@@ -167,7 +167,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 точно по исходному монтажу. Выберите план, чтобы изменить текст, размеры шрифтов и цвета, перемещайте, обрезайте клипы и плавно меняйте скорость,
 добавляйте любой из 150 планов библиотеки и экспортируйте через Remotion. Превью и рендер совпадают покадрово. Языки интерфейса: English / 中文 / Русский.
 
-![Монтажный стол Motion Workbench](workbench/docs/overview.png)
+![Монтажный стол Motion Workbench](workbench/docs/overview.webp)
 
 [Руководство по монтажному столу: все панели со скриншотами](workbench/GUIDE.md) (на китайском) ·
 [Контракт интеграции](references/workbench.md)
@@ -319,7 +319,7 @@ CLI поиска и загрузки Video Shotcraft реализован нез
 
 Присоединяйтесь к «Vincent 的 AI 交流群 8», чтобы обсуждать приложения ИИ, программирование и создание видео.
 
-<a href="assets/wechat-group.png?v=8"><img src="assets/wechat-group.png?v=8" alt="QR-код AI-сообщества Vincent в WeChat" width="400"></a>
+<a href="assets/wechat-group.webp?v=8"><img src="assets/wechat-group.webp?v=8" alt="QR-код AI-сообщества Vincent в WeChat" width="400"></a>
 
 Отсканируйте QR-код в WeChat. На телефоне сохраните изображение и выберите его из альбома в функции сканирования WeChat.
 

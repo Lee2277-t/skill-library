@@ -21,12 +21,12 @@ const {chromium}=require(process.env.SHOTCRAFT_PLAYWRIGHT || 'playwright');
   }
   const clips={};
   const add=(name,kind,b,empty=false)=>{clips[name]={kind,x:Math.round(b.x),y:Math.round(b.y),w:Math.round(b.x+b.w)-Math.round(b.x),h:Math.round(b.y+b.h)-Math.round(b.y),empty}};
-  add('projects-full.png','projects',{x:0,y:0,w:L.pageW,h:L.projects.pageH});
-  add('projects-empty.png','projects',{x:0,y:0,w:L.pageW,h:L.projects.pageH},true);
+  add('projects-full.webp','projects',{x:0,y:0,w:L.pageW,h:L.projects.pageH});
+  add('projects-empty.webp','projects',{x:0,y:0,w:L.pageW,h:L.projects.pageH},true);
   for(const b of [...L.projects.cards,...L.float])add(b.file,'projects',b);
-  add('nav.png','projects',L.projects.header);add('card4-hires.png','projects',L.projects.cards[3]);
-  for(const [name,kind,h] of [['detail-full.png','detail',L.detail.pageH],['detail-experiments.png','experiments',L.detail.expPageH],['papers-full.png','papers',L.papers.pageH],['wbr-full.png','wbr',L.wbr.pageH]])add(name,kind,{x:0,y:0,w:L.pageW,h});
-  L.papers.cards.forEach((b,i)=>add(`paper${i+1}.png`,'papers',b));
+  add('nav.png','projects',L.projects.header);add('card4-hires.webp','projects',L.projects.cards[3]);
+  for(const [name,kind,h] of [['detail-full.webp','detail',L.detail.pageH],['detail-experiments.webp','experiments',L.detail.expPageH],['papers-full.webp','papers',L.papers.pageH],['wbr-full.webp','wbr',L.wbr.pageH]])add(name,kind,{x:0,y:0,w:L.pageW,h});
+  L.papers.cards.forEach((b,i)=>add(`paper${i+1}.webp`,'papers',b));
   fs.writeFileSync(path.join(__dirname,'../src/themes/palette-assets.json'),JSON.stringify({pages,clips})+'\n');
   console.log(`Compiled ${Object.keys(clips).length} recolorable assets from ${Object.keys(pages).length} pages`);
  }finally{await browser.close()}

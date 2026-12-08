@@ -20,7 +20,7 @@ export const SCENE_PAPERS_DEFAULTS = {
 type ScenePapersProps = Partial<typeof SCENE_PAPERS_DEFAULTS>;
 
 // paperN.png files, one per card
-const FILES = ['paper1.png', 'paper2.png', 'paper3.png', 'paper4.png', 'paper5.png'];
+const FILES = ['paper1.webp', 'paper2.webp', 'paper3.webp', 'paper4.webp', 'paper5.webp'];
 
 // each card enters at cue, staggered 12 frames, over dur=22 with overshoot ease
 const CUES = [18, 30, 42, 54, 66];
@@ -81,7 +81,7 @@ export const ScenePapers: React.FC<ScenePapersProps> = (props) => {
 
   return (
     <>
-      <PageCam src="textures/live/papers-full.png" pageH={PAGE_H} keys={CAM_KEYS} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
+      <PageCam src="textures/live/papers-full.webp" pageH={PAGE_H} keys={CAM_KEYS} ease={Easing.bezier(0.33, 0, 0.15, 1)}>
         {/* cover the printed cards on the base page so blank slots stack in.
             The base texture already shows the cards; we lay opaque paper
             patches over their positions so the fly-in reads as "stacking". */}

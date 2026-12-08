@@ -28,7 +28,7 @@ export const MaskWipeReal: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: '#f9f6f1', overflow: 'hidden' }}>
       {/* 背景：projects 全景 */}
       <Img
-        src={staticFile('legacy-textures/projects-full.png')}
+        src={staticFile('legacy-textures/projects-full.webp')}
         style={{ position: 'absolute', left: 0, top: -VIEW_Y, width: 1920 }}
       />
       {/* 卡片即窗口 */}
@@ -49,13 +49,13 @@ export const MaskWipeReal: React.FC = () => {
           }}
         >
           <Img
-            src={staticFile('legacy-textures/projects-full.png')}
+            src={staticFile('legacy-textures/projects-full.webp')}
             style={{ position: 'absolute', left: 0, top: -846, width: 1920 }}
           />
         </div>
         {/* 卡片脸：随放大渐隐露出窗内景 */}
         <Img
-          src={staticFile('legacy-textures/card4-hires.png')}
+          src={staticFile('legacy-textures/card4-hires.webp')}
           style={{
             position: 'absolute', inset: 0, width: '100%', height: '100%',
             opacity: Math.max(0, 1 - t * 2.2),

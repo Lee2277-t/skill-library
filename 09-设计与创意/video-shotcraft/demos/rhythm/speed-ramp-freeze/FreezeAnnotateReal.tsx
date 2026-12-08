@@ -38,10 +38,10 @@ const GAP = 52;
 const PITCH = CARD_W + GAP;
 const RAIL = layout.projects.cards;
 const TARGET_K = 5;
-const TARGET_FILE = 'card9.png'; // nano-lab: automated research loop
+const TARGET_FILE = 'card9.webp'; // nano-lab: automated research loop
 const SHIFT = RAIL.findIndex((c) => c.file === TARGET_FILE) - TARGET_K;
 const fileOf = (k: number) => RAIL[(((k + SHIFT) % RAIL.length) + RAIL.length) % RAIL.length].file;
-const cardH = (file: string) => (file === 'card1.png' || file === 'card2.png' ? (CARD_W * 576) / 716 : (CARD_W * 624) / 716);
+const cardH = (file: string) => (file === 'card1.png' || file === 'card2.webp' ? (CARD_W * 576) / 716 : (CARD_W * 624) / 716);
 const RAIL_TOP = 336;
 const PX = 26; // 每源帧导轨位移（px）
 

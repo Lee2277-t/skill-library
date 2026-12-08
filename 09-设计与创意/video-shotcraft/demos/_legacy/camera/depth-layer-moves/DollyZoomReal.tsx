@@ -26,7 +26,7 @@ export const DollyZoomReal: React.FC = () => {
           filter: `blur(${bgBlur}px) saturate(0.9)`,
         }}
       >
-        <Img src={staticFile('legacy-textures/projects-full.png')} style={{ position: 'absolute', left: 0, top: -400, width: 1920, opacity: 0.55 }} />
+        <Img src={staticFile('legacy-textures/projects-full.webp')} style={{ position: 'absolute', left: 0, top: -400, width: 1920, opacity: 0.55 }} />
         {BG_CARDS.slice(0, 8).map((c, k) => (
           <Img
             key={c.file + k}
@@ -43,7 +43,7 @@ export const DollyZoomReal: React.FC = () => {
       </div>
       {/* 主体：高清卡视觉大小恒定钉在屏中，落影渐深强调"世界在动我不动" */}
       <Img
-        src={staticFile('legacy-textures/card4-hires.png')}
+        src={staticFile('legacy-textures/card4-hires.webp')}
         style={{
           position: 'absolute', left: 960 - 260, top: 540 - 228, width: 520,
           borderRadius: 14,

@@ -129,6 +129,6 @@ test("snapshot imports resolve locally and legacy textures use an isolated names
   }
   const assets = path.join(wb, "public/legacy-textures");
   assert.equal(fs.realpathSync(assets), fs.realpathSync(path.join(legacyDir, "_textures")));
-  assert.ok(fs.existsSync(path.join(assets, "agent-stream.jpg")));
+  assert.ok(fs.existsSync(path.join(assets, "agent-stream.webp")));
   assert.ok(!fs.readFileSync(path.join(wb, "src/mediaManifest.ts"), "utf8").includes("legacy-textures/"));
 });

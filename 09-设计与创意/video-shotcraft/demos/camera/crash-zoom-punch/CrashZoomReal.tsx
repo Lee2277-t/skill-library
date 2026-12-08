@@ -112,7 +112,7 @@ const World: React.FC<{ f: number; lift: number; lock: number; breath: number }>
             </div>
             <div style={{ position: 'absolute', left: 0, top: CHROME, width: WIN.w, height: WIN.h, overflow: 'hidden' }}>
               <div style={{ position: 'absolute', left: -WIN.x, top: -WIN.y, width: 1920, height: layout.projects.pageH }}>
-                <Img src={staticFile('textures/live/projects-full.png')} style={{ position: 'absolute', width: 1920 }} />
+                <Img src={staticFile('textures/live/projects-full.webp')} style={{ position: 'absolute', width: 1920 }} />
                 {/* 点名：卡片外一圈极大 spread 的影子当遮罩，周边压成暖黑；目标卡生出浮起影 */}
                 {lift > 0.001 && (
                   <div
@@ -123,7 +123,7 @@ const World: React.FC<{ f: number; lift: number; lock: number; breath: number }>
                   />
                 )}
                 {/* 高清目标卡覆盖原位，放大后文字仍锐（Q2） */}
-                <Img src={staticFile('textures/live/card4-hires.png')} style={{ position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: CARD.h, borderRadius: CARD_R }} />
+                <Img src={staticFile('textures/live/card4-hires.webp')} style={{ position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: CARD.h, borderRadius: CARD_R }} />
                 {/* 轮廓光：主角唯一的光效，贴着圆角走（Q4） */}
                 {lift > 0.001 && (
                   <div

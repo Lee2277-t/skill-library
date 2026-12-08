@@ -113,7 +113,7 @@ seal(text, color)                          # 朱印（两字竖排）
 
 底衬尺寸：**字标外扩 1.10–1.15 倍**，偏移不超过字高的 8%。上一版把纸片做成 1.25 倍、还压住厂牌条，整张图就被纸吃掉了。
 
-参考图：`<skill>/reference/example-painted.png`（整词描边 + 底衬 + 环绕 + 附着）、`<skill>/reference/compare-official.png`（官方 vs 逐字贴纸 vs 整词）。
+参考图：`<skill>/reference/example-painted.webp`（整词描边 + 底衬 + 环绕 + 附着）、`<skill>/reference/compare-official.webp`（官方 vs 逐字贴纸 vs 整词）。
 
 ### 4.3 如果用图像模型出图案
 
@@ -252,4 +252,4 @@ halftone: 亮部 mask = clip((lum-0.62)/0.38)^1.2, pitch 5, 压 6%
 grain 1.2%，R×1.012 / B×0.988
 ```
 
-参考成品：`<skill>/reference/sleeve-ivory.png`、`sleeve-red.png`。
+参考成品：`<skill>/reference/sleeve-ivory.webp`、`sleeve-red.webp`。

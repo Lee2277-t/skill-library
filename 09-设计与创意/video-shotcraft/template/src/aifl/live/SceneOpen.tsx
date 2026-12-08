@@ -218,7 +218,7 @@ export const SceneOpen: React.FC<SceneOpenProps> = (props) => {
       {frame >= 84 ? (
         <AbsoluteFill style={{ opacity: macroIn }}>
           <PageCam
-            src="textures/live/projects-full.png"
+            src="textures/live/projects-full.webp"
             pageH={PAGE_H}
             keys={CAM_KEYS}
             ease={PUSH_EASE}
@@ -286,7 +286,7 @@ export const SceneOpen: React.FC<SceneOpenProps> = (props) => {
                       px) and samples DOWN from the 1432px source — crisp — rather
                       than being downsampled to layout size and GPU-upscaled. */}
                   <Img
-                    src={asset('textures/live/card4-hires.png')}
+                    src={asset('textures/live/card4-hires.webp')}
                     style={{
                       position: 'absolute',
                       inset: 0,

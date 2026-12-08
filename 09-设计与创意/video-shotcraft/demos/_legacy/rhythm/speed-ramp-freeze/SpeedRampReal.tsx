@@ -29,7 +29,7 @@ const Scene: React.FC = () => {
           return (
             <Img
               key={k}
-              src={staticFile(`legacy-textures/${isTarget ? 'card4-hires.png' : c.file}`)}
+              src={staticFile(`legacy-textures/${isTarget ? 'card4-hires.webp' : c.file}`)}
               style={{
                 position: 'absolute', left: k * (CARD_W + GAP), top: isTarget ? -16 : 0,
                 width: CARD_W, borderRadius: 12,

@@ -46,5 +46,5 @@ try {
 
 - [字幕规范](references/02-字幕规范.md)用于时间轴格式、排版、预览与段落设计。
 - [制作流程](references/01-流程规范.md)用于需要从音频做到成片的项目。
-- [研究笔记](references/03-研究笔记.md)和 [字体库](references/04-字体库.md)用于选择版式和字体。`assets/sample-hero.png` 和 `assets/sample-sections.png` 是视觉对照样例。
+- [研究笔记](references/03-研究笔记.md)和 [字体库](references/04-字体库.md)用于选择版式和字体。`assets/sample-hero.webp` 和 `assets/sample-sections.webp` 是视觉对照样例。
 - 卡拉 OK、竖排和定制运动属于单独的排版实验。卡拉 OK 先有音节时间轴，竖排先验证长音、标点和混排。

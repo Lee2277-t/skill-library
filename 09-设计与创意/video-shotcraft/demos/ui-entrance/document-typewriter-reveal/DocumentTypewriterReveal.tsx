@@ -152,7 +152,7 @@ export const DocumentTypewriterReveal: React.FC = () => {
                 boxShadow: `0 0 0 1.5px ${alpha('#ffffff', 0.35)}, 0 70px 160px -20px ${alpha(L.shadow, 0.95)}, 0 20px 60px ${alpha('#000000', 0.55)}`,
               }}
             >
-              <Img src={staticFile('textures/live/wbr-full.png')} style={{ position: 'absolute', width: PAGE_W, height: PAGE_H }} />
+              <Img src={staticFile('textures/live/wbr-full.webp')} style={{ position: 'absolute', width: PAGE_W, height: PAGE_H }} />
 
               {blocks.map((p, i) => {
                 const cue = cueFor(i);

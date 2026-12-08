@@ -147,7 +147,7 @@ export const SceneFlyIn: React.FC<SceneFlyInProps> = (props) => {
 
   return (
     <PageCam
-      src="textures/live/projects-empty.png"
+      src="textures/live/projects-empty.webp"
       pageH={PAGE_H}
       keys={CAM_KEYS}
       ease={Easing.bezier(0.33, 0, 0.15, 1)}

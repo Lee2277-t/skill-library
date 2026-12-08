@@ -58,7 +58,7 @@ const Scene: React.FC = () => {
       {frame < 42 ? (
         <div style={{ position: 'absolute', transform: `translateX(${pushX}px)` }}>
           <Img
-            src={staticFile('legacy-textures/projects-full.png')}
+            src={staticFile('legacy-textures/projects-full.webp')}
             style={{ position: 'absolute', left: 0, top: A_VIEW_Y, width: A_W }}
           />
         </div>
@@ -96,7 +96,7 @@ const Scene: React.FC = () => {
           }}
         >
           <Img
-            src={staticFile('legacy-textures/wbr-full.png')}
+            src={staticFile('legacy-textures/wbr-full.webp')}
             style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080 }}
           />
         </div>
