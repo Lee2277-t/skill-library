@@ -6,7 +6,26 @@ when-not-to-use: 不替代宿主已有 PPT 查看能力；本库不保证依赖�
 
 # PPT 原生生成与改稿
 
-这是 PPT Master 的本地入口。上游完整技能包在 `upstream/`，其工作流、脚本、模板、许可证和署名保持原样；本入口提供中文选用与环境边界，不改写上游保护文件。
+> **upstream 不再随本仓库分发，首次使用先安装。** 在本技能目录运行
+> `pwsh -NoProfile -ExecutionPolicy Bypass -File ./scripts/install-upstream.ps1`，
+> 脚本把 [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)（MIT）浅克隆到 `upstream/`；
+> 已安装时重复运行会执行 `git pull --ff-only` 更新。Windows PowerShell 5.1 把 `pwsh` 换成 `powershell`。
+> 上游为 MIT 许可，来源与许可见 [_来源.md](_来源.md)；本库不修改上游内容。
+
+这是 PPT Master 的本地入口。上游完整技能包此前以 `upstream/` vendored 随库分发，现改为按需安装：运行安装脚本后，`upstream/` 是上游仓库浅克隆，技能本体位于 `upstream/skills/ppt-master/`。其工作流、脚本、模板、许可证和署名保持原样；本入口提供中文选用与环境边界，不改写上游保护文件。未安装时，下文指向 `upstream/` 的链接暂不可用。
+
+## 安装上游
+
+首次使用、或提示 `upstream/` 缺失时，先在本技能目录执行（需要 Git 和访问 github.com 的网络）：
+
+```powershell
+pwsh -NoProfile -ExecutionPolicy Bypass -File ./scripts/install-upstream.ps1
+```
+
+- 脚本行为：`upstream/` 不存在时执行 `git clone --depth 1 https://github.com/hugohe3/ppt-master.git upstream`；已存在且是 git 检出时执行 `git pull --ff-only`。上游重写历史会让 `pull` 失败，此时删除 `upstream/` 后重跑脚本即可。
+- 安装后技能根目录是 `upstream/skills/ppt-master/`，`SKILL.md`、`requirements.txt`、`scripts/`、`templates/`、`workflows/` 都在该目录下。
+- 手动等价命令：在本技能目录执行 `git clone --depth 1 https://github.com/hugohe3/ppt-master.git upstream`。
+- `upstream/` 已被 `.gitignore` 忽略，安装结果不会进入本仓库的提交；不要修改其中任何文件，需要定制时在用户项目里覆盖。
 
 ## 选路线
 
@@ -22,9 +41,9 @@ when-not-to-use: 不替代宿主已有 PPT 查看能力；本库不保证依赖�
 
 ## 调用上游
 
-1. 读取 [上游 SKILL.md](upstream/SKILL.md)，将其所在的 `upstream` **绝对路径**作为上游 `SKILL_DIR`，不是本入口所在目录。Windows 使用本机实际 Python；没有 `python3` 时用 `python`。
+1. 读取 [上游 SKILL.md](upstream/skills/ppt-master/SKILL.md)，将其所在的 `upstream/skills/ppt-master` **绝对路径**作为上游 `SKILL_DIR`，不是本入口所在目录。Windows 使用本机实际 Python；没有 `python3` 时用 `python`。
 2. 先检查其完整性脚本，再按 `workflows/routing.md` 选择一条适用路线，只读该路线触发的资源。完整性失败时报告来源与缺失项，不篡改署名、许可证或校验器以绕过。
-3. 执行前核对 [上游依赖](upstream/requirements.txt) 与本机可用环境。Python 3.10+；SVG 导出、路径合并、文档转换、旁白等各有依赖，按路线选择。不要自动向全局环境安装整套依赖或运行更新脚本。
+3. 执行前核对 [上游依赖](upstream/skills/ppt-master/requirements.txt) 与本机可用环境。Python 3.10+；SVG 导出、路径合并、文档转换、旁白等各有依赖，按路线选择。不要自动向全局环境安装整套依赖或运行更新脚本。
 4. 上游的角色是工作职责，不代表本次自动创建多个对话。遵守当前宿主与项目的调用规则；用户已确认的大纲、风格、范围和有效执行授权应继续使用，不重复询问同一决策。若实际路线仍要求一个尚未获准的检查点，明确说明对应文件与理由。
 5. 在用户项目的独立输出目录保存材料、大纲、设计说明、源文件、PPTX 和验证结果，不写入本技能包。素材、模型或语音服务需要外部请求时，按当前授权、数据范围和成本约束选择；不会因上游推荐就改模型、支付或上传资料。
 

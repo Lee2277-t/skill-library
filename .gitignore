@@ -18,6 +18,9 @@ desktop.ini
 13-外部开源资源/capsule-cinema/
 13-外部开源资源/rea-video/
 
+# PPT Master 上游按 scripts/install-upstream.ps1 按需安装，不入库
+08-办公文档/PPT原生生成与改稿/upstream/
+
 # Python 缓存
 __pycache__/
 *.pyc
