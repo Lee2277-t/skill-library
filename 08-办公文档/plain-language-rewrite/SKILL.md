@@ -42,3 +42,18 @@ Make the text easier to understand without making it less true.
 Return the rewritten text directly by default. Add a short note only when a necessary nuance cannot be preserved cleanly.
 
 For contracts, policies, medical, legal, financial, safety, or compliance material, do not present the rewrite as a substitute for the authoritative source. Preserve defined terms where changing them could alter obligations, and flag any sentence whose meaning cannot be simplified safely.
+
+## 何时不用
+
+- 不替代合同、政策、医疗、法律、金融、安全或合规原文；这些只做可读性改写，权威版本不变。
+- 不改成幼稚腔调或强行口语化；用户没要求时不动作者立场。
+- 不编造例子、证据或数字来「讲清楚」——原文没有的就不补。
+
+## 验收
+
+- [ ] 改写稿与原文逐条比对后，条件、例外、数字、日期、名称和不确定性都没有丢失或加强。
+- [ ] 每个抽象名词都能指到具体的施动者、动作、对象与后果；无法落地的句子被标出而不是硬改。
+- [ ] 必要术语第一次出现时有白话解释，且解释没有替换真实机制。
+- [ ] 长文/高风险材料有一份 meaning ledger（actor / action / object / condition / exception / number / uncertainty / disclaimer），并已逐句回核。
+- [ ] 交付时说明哪些句子为保真而未简化，以及哪些含义无法安全简化。
+

@@ -28,6 +28,12 @@ author's machine, not guaranteed to exist: `D:\翻译工具\core\lang_detect.py`
 - This skill owns only: verdict forensics → gate tuning → heading lookup placement →
   memory/latency quantification.
 
+## 何时不用
+
+- 不负责模型加载、解码参数（`</s>`、`compute_type`）与断网证明——那是 `ctranslate2-offline-mt-integration` 的范围。
+- 不负责 GUI 驱动与内存采集（`rss_before/rss_peak`）——复用 `tkinter-gui-headless-e2e-qa` 的 harness，别在这里重建。
+- 阈值不可照搬到别的模型组合或语料：40 / 0.9 / 24 / 3 是在 en→zh Marian + NLLB-200 int8 上调出来的，换组合必须重跑 probe。
+
 ## Decision pipeline order (the invariant)
 
 Per segment, gates must run in exactly this order:
@@ -192,3 +198,12 @@ After any threshold change:
   `--app-dir`; run it with the app's own interpreter so `langdetect` (and `python-docx` for
   `--docx`) resolve. `--module` / `--detect` override the routing module and function;
   `--segments FILE` (one segment per line) bypasses document extraction.
+
+## 验收
+
+- [ ] 取证先行：`route_probe.py` 覆盖正文、表格单元格与页眉页脚，逐段输出 `letters` 与检测置信度，且指向 GUI 实际使用的那份文件。
+- [ ] 英文夹具 26 段全部判为 English，界面日志不再出现「loading multilingual model」；耗时与峰值 RSS 给出 before/after 两个读数。
+- [ ] 短标题不回退：`Confidential · Demo Document`、`Climate model analysis` 留在英文模型；≥60 字母的法/意句子仍路由到对应语种。
+- [ ] 查表命中：`Оглавление`、`Таблица 3` 输出 `目录`、`表3`，仅日文汉字标题（`別添資料`）不再被判成中文跳过。
+- [ ] 阈值改动后四条回归断言双向都跑过，被「保留原文」的短句数量出现在运行摘要里。
+

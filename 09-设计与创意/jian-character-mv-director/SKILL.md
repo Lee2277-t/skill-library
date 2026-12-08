@@ -71,3 +71,12 @@ For a critique, lead with the earliest failed layer: story rule, character motiv
 - Stop before full song production if the 30-second chorus does not create a memorable hook and a clear emotional turn.
 - Stop before full art production if the 10-shot pilot drifts on face, hairline, veil, fingers, flower, buckle, pendant, or palette.
 - Stop before public release if the voice model, song rights, or character-use scope is not approved.
+
+## 验收
+
+- [ ] The high-concept rule answers all eight contract questions (cause, control, scope, cost, exception, stakes, choice, payoff); if any is missing, no treatment is delivered.
+- [ ] The 30-second motif/chorus has one memorable hook and one clear emotional turn, with a timestamped audio or animatic reference.
+- [ ] The 10-shot pilot holds face, hairline, veil, fingers, flower, buckle, pendant, and palette; drift is listed per shot.
+- [ ] Every shot card carries time, lyric/sound event, audience task, visual action, lens, camera path, focus, continuity, transition, and ending state.
+- [ ] All six artifacts (DIRECTOR_PLAN, MV_STRUCTURE, SHOT_CARDS, STYLE_BIBLE, CONTINUITY_LOCK, PRODUCTION_PLAN) exist as named deliverables, and no paid API or external renderer was used without explicit authorization.
+

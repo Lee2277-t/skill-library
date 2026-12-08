@@ -248,13 +248,23 @@ def check_skill(skill_dir: Path, display: str) -> tuple[list[Finding], dict]:
     if not name:
         findings.append(Finding(FAIL, "NAME_MISSING", "frontmatter 缺 name", display, "SKILL.md", name_line))
     elif not NAME_RE.match(name):
-        findings.append(
-            Finding(
-                FAIL, "NAME_INVALID",
-                f"name={name!r} 不符合 ^[a-z0-9-]{{1,64}}$（小写字母/数字/连字符，1-64 位）",
-                display, "SKILL.md", name_line,
+        if any(ord(ch) > 127 for ch in name):
+            # 合集入口/中文目录入口允许中文 name；叶子技能仍应是 slug
+            findings.append(
+                Finding(
+                    WARN, "NAME_NON_ASCII",
+                    f"name={name!r} 含非 ASCII 字符；合集入口可接受，叶子技能应改为小写连字符 slug",
+                    display, "SKILL.md", name_line,
+                )
             )
-        )
+        else:
+            findings.append(
+                Finding(
+                    FAIL, "NAME_INVALID",
+                    f"name={name!r} 不符合 ^[a-z0-9-]{{1,64}}$（小写字母/数字/连字符，1-64 位）",
+                    display, "SKILL.md", name_line,
+                )
+            )
 
     if not description:
         findings.append(
@@ -326,14 +336,25 @@ def check_links(skill_dir: Path, md: Path, display: str) -> list[Finding]:
             continue
         resolved = (md.parent / target)
         if not resolved.exists():
-            findings.append(
-                Finding(
-                    FAIL, "LINK_MISSING",
-                    f"相对引用不存在：{target}",
-                    display, md.relative_to(skill_dir).as_posix() if md.is_relative_to(skill_dir) else md.name,
-                    lineno,
+            target_posix = target.replace("\\", "/").lstrip("./")
+            if target_posix.startswith("upstream/"):
+                findings.append(
+                    Finding(
+                        WARN, "LINK_CONDITIONAL",
+                        f"引用安装后才存在的 upstream 文件：{target}（首次使用先跑安装脚本，属条件链接）",
+                        display, md.relative_to(skill_dir).as_posix() if md.is_relative_to(skill_dir) else md.name,
+                        lineno,
+                    )
                 )
-            )
+            else:
+                findings.append(
+                    Finding(
+                        FAIL, "LINK_MISSING",
+                        f"相对引用不存在：{target}",
+                        display, md.relative_to(skill_dir).as_posix() if md.is_relative_to(skill_dir) else md.name,
+                        lineno,
+                    )
+                )
     return findings
 
 

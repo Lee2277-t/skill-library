@@ -25,6 +25,12 @@ here was verified for multilingual or NLLB-style models.
 - `SentencePieceProcessor` cannot open the `.spm` file (path contains non-ASCII characters).
 - Someone claims the process never touches the network and that claim needs proof.
 
+## 何时不用
+
+- 不用于其他语向或多语 NLLB 模型：本文只验证 en→zh 的 OPUS-MT/Marian，换模型必须重跑 smoke test。
+- 不承诺质量等同在线 API：短标题与缩写仍会误译，且本地运行不等于涉密安全许可。
+- 不修 PDF 排版或字体问题：渲染出的拉丁字符全角是字体缺失，不是翻译链路，别在这里改解码参数。
+
 ## Stage 1 — load
 
 ```python
@@ -250,3 +256,12 @@ and controlled deployment. Keep the model's licence attribution (OPUS-MT is CC-B
 
 Both need `ctranslate2` and `sentencepiece` in the interpreter (an app venv is enough;
 no torch, no transformers). Use the app's own venv python, not a system interpreter.
+
+## 验收
+
+- [ ] `scripts/ct2_offline_smoke.py` 退出码 0；A/B 四格里 `</s>` + 注入句号那格乱码计数为 0（模型不同时写实测数，不照抄 0）。
+- [ ] 15 条短标题抽样里没有残留的注入句号，也没有 `目录目录`、`导言 导言 导言` 这类重复；`drop` 标记逐项随批结果传递。
+- [ ] `compute_type="int8"`、`source.spm` 编码 / `target.spm` 解码；模型路径含中文时 `model_proto=read_bytes()` 能加载，报错信息里带模型目录。
+- [ ] 语言门两层都接上：纯中文句子被判「已是中文」不送翻译，日/俄整段被拦，运行摘要里有 kept-as-not-English 计数。
+- [ ] 保密模式下 `urlopen` / `create_connection` / `getaddrinfo` / `connect_ex` 四个探针全部抛错，`logs/app.log` 与 `cache/*.sqlite` 的 size+mtime 不变且无新增文件，同时模型仍能加载推理。
+

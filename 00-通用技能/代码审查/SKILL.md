@@ -1,6 +1,6 @@
 ---
 name: review-agent
-description: Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions.
+description: Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions. 发起评审用 requesting-code-review，接收反馈用 receiving-code-review；本技能只做只读缺陷评审。
 when-not-to-use: 只审指定改动的只读评审：不改代码、不发评论；不报既有问题与风格碎屑
 ---
 

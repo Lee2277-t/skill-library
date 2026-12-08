@@ -208,6 +208,16 @@ return re.sub(r"[A-Za-z]{2,}", repair, text)
 6. 混合语种一批（英/法/德/俄各一句丢进同一个数组）→ 每句都出中文，验证 `from=` 留空的逐段自动判定没串味。
 7. 断网（拔网线或 hosts 屏蔽）→ 明确报错而不是无限重试，且失败段保留原文。
 
+## 验收
+
+上面 7 步跑完后，按这五条判是否交付（任一条不满足就不算完成）：
+
+- [ ] 探针通过：`--probe` 退出码 0，并打印实际可用通道与 host（Edge / bing / mymemory 至少一条）。
+- [ ] 批量闭环：≥3 段一次批量返回，段数 / 顺序 / 非空四项校验全过，回显检测命中 0 条。
+- [ ] 缓存生效：同一命令重跑 `cache hits` 等于段数、耗时 0.00 秒且无网络请求；换 `--engine` 后不命中另一引擎的缓存。
+- [ ] 降级可证：强走兜底或禁用主通道后，失败段保留原文并计入 `failed_count`，日志没有逐段刷屏。
+- [ ] 边界输入：>900 字符自动分片且拼接无缺字（Edge 用 >4000 字符复测）；英法德俄混批每句都出中文；断网时明确报错而不无限重试。
+
 ## Resources
 
 - `scripts/free_translate.py` — 纯标准库实现，可 CLI 可 import（`BingEngine` / `MyMemoryEngine` / `TranslationCache` / `Translator` / `split_for_api` / `make_batches`）。译文走 stdout，日志与摘要走 stderr；Windows 下已内置 stdout UTF-8 重配置（控制台默认 GBK 会把中文译文打成乱码，那不是翻译失败）。

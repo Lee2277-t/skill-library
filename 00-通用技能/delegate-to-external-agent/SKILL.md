@@ -1,6 +1,7 @@
 ---
 name: delegate-to-external-agent
 description: 交给外部 agent / 让另一个 agent 审一下 / review / 第二意见 / 交叉验证 / 用另一个模型验证 / 交给 Codex / 交给 Claude 实现时使用。用 codex_dispatch 或 claude_dispatch 把任务派给本机的 Codex 或 Claude Code，一次调用阻塞到它退出拿到回答，可用 resume 续同一会话。不用于几行改动，也不用于对应的 CLI 未安装或未登录时。
+when-not-to-use: 不用于几行就能改完的小改动、或自己动手就能验证的活；对应 CLI 未安装/未登录时不派，反复重试只会白等超时。
 ---
 
 # 把任务交给外部 agent

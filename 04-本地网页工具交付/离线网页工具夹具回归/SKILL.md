@@ -69,6 +69,14 @@ node scripts/verify-package-parity.cjs <package.zip> <srcDir>
 - **file:// 的请求限制**：个别浏览器直接禁掉 `file://` 页面的网络请求。备选：把夹具内容 base64 内联进脚本，再还原成 `ArrayBuffer`；或把应用本身也放到 `127.0.0.1` 上跑同源。
 - **没被覆盖的动作**：劫持 `writeFile` 证明了 workbook 内容与文件名，但没证明真实浏览器里的下载动作。报告时要把这条差异说清楚，不要说"导出已实测"。
 
+## 验收
+
+- [ ] 夹具全是合成数据，服务器只绑 `127.0.0.1`，结束后进程已杀，夹具目录不在交付包和被测项目里。
+- [ ] 每个夹具 URL 进断言前先断言 200；端口取自 `READY` 行而不是硬编码 8790。
+- [ ] 逻辑回归通过，且期望值从夹具定义反推（不是跑出来多少记多少）；9 类边界样本各有结果。
+- [ ] 导出闭环：劫持写文件函数拿到 workbook 与文件名，断言 sheet 名、列头、关键单元格；回灌结果与页面一致，并注明真实浏览器下载动作未覆盖。
+- [ ] 交付包一致性：`verify-package-parity.cjs` 输出 `MISSING=0 / DIFF=0`，并记录 `SOURCE_FILES` / `ZIP_FILES` 计数。
+
 ## Resources
 
 - [scripts/serve-dir.cjs](scripts/serve-dir.cjs) — 只绑 127.0.0.1、带 CORS 头的一次性夹具服务器。

@@ -108,3 +108,16 @@ of other locations.
   `WindowsApps`, servicing data, or active installer caches.
 - If the scope is unclear or overlaps protected content, stop and ask for the
   exact directory or application to target.
+
+## 何时不用
+
+- 不用于排查「记忆」或模型能力问题：先确认用户要删的是磁盘文件，这是存储审计，不是记忆修复。
+- 不动源码、`.git`、Codex 会话与状态、已安装技能/插件、凭据、浏览器配置和用户文档；这些只在报告里列为 `protected`。
+- 用户只说「清一下」而没给范围时不删任何东西：先出候选清单等确认。
+
+## 验收
+
+- [ ] 只读扫描已跑过，报告给出磁盘剩余空间、监控总量与最大的几个路径；每个候选目标都有精确路径、实测大小与预计可回收字节。
+- [ ] 每个候选都归入 `low` / `review` / `protected`，且 `protected` 路径没有出现在删除清单里。
+- [ ] 若执行了清理：报告删除的路径数、实际回收字节，以及每个跳过项（被占用 / 已变化 / 超范围）及原因。
+- [ ] 操作后重新测量剩余空间并给出前后差值；只读审计则明确写「未删除任何文件」。
