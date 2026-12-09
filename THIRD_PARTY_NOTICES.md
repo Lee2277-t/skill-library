@@ -13,7 +13,7 @@
 | `00-通用技能/Karpathy 编码四原则` | Karpathy 编码守则整理 | MIT |
 | `00-通用技能/追问拷打`、`11-开发辅助/项目大扫除`、`11-开发辅助/技术选型比较` | nagi-studio/skills | MIT |
 | `09-设计与创意/video-shotcraft` | 上游整包收录 | Apache-2.0 |
-| `13-外部开源资源/capsule-cinema`、`rea-video` | 上游整包收录 | 见各自 `_来源.md` |
+| `13-外部开源资源/capsule-cinema`、`rea-video` | 本机 junction 镜像，未随仓库发布 | 见本机技能目录的 `_来源.md` |
 
 未逐项列出的目录，按同目录 `_来源.md` 处理；找不到来源文件的，视为“来源待补”，不应对外再分发。
 
