@@ -19,7 +19,7 @@ jobs:
           python "00-通用技能/技能创建/scripts/validate_skill.py" --library . --out /tmp/skills.csv
       - name: Upload report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: skills-validation
           path: /tmp/skills.csv
