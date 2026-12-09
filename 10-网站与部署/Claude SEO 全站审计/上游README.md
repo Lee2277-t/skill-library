@@ -53,11 +53,9 @@ Claude SEO is built from 26 sub-skills and 19 specialist agents, and up to 17 ag
 
 Type `/seo` in Claude Code to see every command:
 
-![Claude SEO /seo command demo in the Claude Code terminal](screenshots/seo-command-demo.gif)
+> Demo GIFs were removed from the upstream repository; see [the upstream README](https://github.com/AgriciDaniel/claude-seo).
 
 Run a full audit and watch the agents fan out across the site:
-
-![Claude SEO /seo audit demo: parallel agents producing a prioritized action plan](screenshots/seo-audit-demo.gif)
 
 [Watch the full demo on YouTube](https://www.youtube.com/watch?v=COMnNlUakQk)
 
@@ -109,7 +107,7 @@ The project's own site, [claude-seo.md](https://claude-seo.md), audited with Cla
 
 <img src="assets/readme/v3/map.svg" width="1200" height="420" alt="The six groups of SEO commands on a map: audits, technical SEO, content, schema and AI search, local and commerce, and extensions. The crew walks the path and each of the 30 commands is ticked off." />
 
-30 core and extension commands in six groups. Open one to see what is inside; a few more extension commands are in the [full command reference](docs/COMMANDS.md).
+30 core and extension commands in six groups. Open one to see what is inside; a few more extension commands are in the [full command reference](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/COMMANDS.md).
 
 <details>
 <summary><b>Audits and Planning</b> (5 commands)</summary>
@@ -188,7 +186,7 @@ but absent from the schema. This content-schema mismatch can confuse search engi
 
 </details>
 
-Want the details? Read the [methodology](skills/seo/references/thinking-framework.md) and the [architecture](docs/ARCHITECTURE.md).
+Want the details? Read the [methodology](skills/seo/references/thinking-framework.md) and the [architecture](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/ARCHITECTURE.md).
 
 ## Install
 
@@ -315,7 +313,7 @@ Crawlers like Screaming Frog crawl faster and deeper, and big SEO suites have th
 <summary><b>Does my data leave my computer?</b></summary>
 <br />
 
-Claude SEO runs inside Claude Code, so the pages and data it analyzes are sent to Claude, Anthropic's model, the same as anything else you work on in Claude Code. Reports are saved as files on your machine. No SEO service or other third party sees your data unless you connect an extension or API yourself. Besides the site you audit, some checks read public sources such as Wikipedia, Reddit and Common Crawl. See [PRIVACY.md](PRIVACY.md) for the full list.
+Claude SEO runs inside Claude Code, so the pages and data it analyzes are sent to Claude, Anthropic's model, the same as anything else you work on in Claude Code. Reports are saved as files on your machine. No SEO service or other third party sees your data unless you connect an extension or API yourself. Besides the site you audit, some checks read public sources such as Wikipedia, Reddit and Common Crawl. See [PRIVACY.md](https://github.com/AgriciDaniel/claude-seo/blob/main/PRIVACY.md) for the full list.
 
 </details>
 
@@ -348,7 +346,7 @@ Optional add-ons that bring in more data. Claude SEO works fully without them.
 - **Bing Webmaster:** Bing data plus instant IndexNow submission
 - **Unlighthouse:** Lighthouse scores for every page of your site
 
-Setup guides live in [`extensions/`](extensions/).
+Setup guides live in [`extensions/`](https://github.com/AgriciDaniel/claude-seo/tree/main/extensions).
 
 ## Star history
 
@@ -370,11 +368,11 @@ Setup guides live in [`extensions/`](extensions/).
 | [FLOW](https://github.com/AgriciDaniel/flow) | An evidence-led SEO framework with 42 AI prompts |
 | [AI Marketing Claude](https://github.com/zubair-trabzada/ai-marketing-claude) | Community suite for copy, email, ads and funnels |
 
-**Docs:** [Installation](docs/INSTALLATION.md) · [Commands](docs/COMMANDS.md) · [Architecture](docs/ARCHITECTURE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Extensions setup](docs/MCP-INTEGRATION.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Contributors](CONTRIBUTORS.md)
+**Docs:** [Installation](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/INSTALLATION.md) · [Commands](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/COMMANDS.md) · [Architecture](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/ARCHITECTURE.md) · [Troubleshooting](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/TROUBLESHOOTING.md) · [Extensions setup](https://github.com/AgriciDaniel/claude-seo/blob/main/docs/MCP-INTEGRATION.md) · [Security](https://github.com/AgriciDaniel/claude-seo/blob/main/SECURITY.md) · [Privacy](https://github.com/AgriciDaniel/claude-seo/blob/main/PRIVACY.md) · [Contributors](https://github.com/AgriciDaniel/claude-seo/blob/main/CONTRIBUTORS.md)
 
 ## License and contributing
 
-MIT License, see [LICENSE](LICENSE). Contributions are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) first and mention the checks you ran in your pull request.
+MIT License, see [LICENSE](https://github.com/AgriciDaniel/claude-seo/blob/main/LICENSE). Contributions are welcome: read [CONTRIBUTING.md](https://github.com/AgriciDaniel/claude-seo/blob/main/CONTRIBUTING.md) first and mention the checks you ran in your pull request.
 
 ## Author
 

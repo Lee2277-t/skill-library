@@ -41,9 +41,9 @@ pwsh -NoProfile -ExecutionPolicy Bypass -File ./scripts/install-upstream.ps1
 
 ## 调用上游
 
-1. 读取 [上游 SKILL.md](upstream/skills/ppt-master/SKILL.md)，将其所在的 `upstream/skills/ppt-master` **绝对路径**作为上游 `SKILL_DIR`，不是本入口所在目录。Windows 使用本机实际 Python；没有 `python3` 时用 `python`。
+1. 读取 [上游 SKILL.md](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/SKILL.md)，将其所在的 `upstream/skills/ppt-master` **绝对路径**作为上游 `SKILL_DIR`，不是本入口所在目录。Windows 使用本机实际 Python；没有 `python3` 时用 `python`。
 2. 先检查其完整性脚本，再按 `workflows/routing.md` 选择一条适用路线，只读该路线触发的资源。完整性失败时报告来源与缺失项，不篡改署名、许可证或校验器以绕过。
-3. 执行前核对 [上游依赖](upstream/skills/ppt-master/requirements.txt) 与本机可用环境。Python 3.10+；SVG 导出、路径合并、文档转换、旁白等各有依赖，按路线选择。不要自动向全局环境安装整套依赖或运行更新脚本。
+3. 执行前核对 [上游依赖](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/requirements.txt) 与本机可用环境。Python 3.10+；SVG 导出、路径合并、文档转换、旁白等各有依赖，按路线选择。不要自动向全局环境安装整套依赖或运行更新脚本。
 4. 上游的角色是工作职责，不代表本次自动创建多个对话。遵守当前宿主与项目的调用规则；用户已确认的大纲、风格、范围和有效执行授权应继续使用，不重复询问同一决策。若实际路线仍要求一个尚未获准的检查点，明确说明对应文件与理由。
 5. 在用户项目的独立输出目录保存材料、大纲、设计说明、源文件、PPTX 和验证结果，不写入本技能包。素材、模型或语音服务需要外部请求时，按当前授权、数据范围和成本约束选择；不会因上游推荐就改模型、支付或上传资料。
 

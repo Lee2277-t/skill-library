@@ -22,7 +22,7 @@ Do not create a Canvas when the user only needs a short answer, a direct code ed
 - Create exactly one `.canvas.tsx` file per canvas. Do not create helper files.
 - Do not create canvas files in the repository or workspace directory unless the user explicitly gives an existing `.canvas.tsx` path to edit.
 - Canvas state sidecars live beside the canvas as `<name>.canvas.data.json`; do not hand-create or move sidecars unless preserving an existing state file.
-- Return the absolute path of the created or updated `.canvas.tsx` file with Markdown link, for example: [Report](/absolute/path/to/my-canvas.canvas.tsx).
+- Return the absolute path of the created or updated `.canvas.tsx` file with Markdown link, for example: `[Report](/absolute/path/to/my-canvas.canvas.tsx)`.
 
 ## SDK discovery
 
