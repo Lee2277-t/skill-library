@@ -14,14 +14,14 @@ These three games show the kind of production work this `$gamestudio` skill is d
 A Taiwan-themed street action game showcase. This type of project benefits from `$gamestudio` for character planning, level pacing, game feel, mission flow, and store-readiness review.
 
 - [Try it on Google Play](https://play.google.com/store/apps/details?id=com.dreamgame.taiwanjusticestreet&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/taiwan-justice-street/gameplay.mp4)
+- Gameplay video (sample asset not published with this repo; see local `assets/showcase/taiwan-justice-street/gameplay.mp4`)
 
 ### Sequence Decipher
 
 A sci-fi battle, auto-combat, and character progression showcase. This type of project benefits from `$gamestudio` for battle loops, character panels, mission systems, chip inventory, numeric feedback, and long-running phase handoff.
 
 - [Try it on Google Play](https://play.google.com/store/apps/details?id=com.guangyuspace.sequencedecipher&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/sequence-decipher/gameplay.mp4)
+- Gameplay video (sample asset not published with this repo; see local `assets/showcase/sequence-decipher/gameplay.mp4`)
 
 <p>
   <img src="assets/showcase/sequence-decipher/battle-start.webp" width="170" alt="Sequence Decipher battle start">
@@ -36,7 +36,7 @@ A sci-fi battle, auto-combat, and character progression showcase. This type of p
 A casual pachinko/basketball and multilingual UI showcase. This type of project benefits from `$gamestudio` for core-loop design, shop upgrades, pet skills, settings screens, localization, mobile layout, and QA checks.
 
 - [Try it on Google Play](https://play.google.com/store/apps/details?id=com.bearball.bonushoops&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/bonus-hoops/gameplay.mp4)
+- Gameplay video (sample asset not published with this repo; see local `assets/showcase/bonus-hoops/gameplay.mp4`)
 
 <p>
   <img src="assets/showcase/bonus-hoops/shop.webp" width="210" alt="Bonus Hoops shop">

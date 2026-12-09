@@ -14,12 +14,12 @@
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/mv-earth.gif" alt="《每一秒初吻》：镜头从长椅拉到整个地球再推回来" width="100%"><br><sub>《每一秒初吻》：镜头从长椅一路拉到整个地球，再推回来</sub></td>
-<td align="center" width="50%"><img src="docs/mv-seasons.gif" alt="《每一秒初吻》：同一张长椅的春夏秋冬" width="100%"><br><sub>《每一秒初吻》：同一张长椅，春夏秋冬，一直坐到老</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/mv-earth.gif</code></sub><br><sub>《每一秒初吻》：镜头从长椅一路拉到整个地球，再推回来</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/mv-seasons.gif</code></sub><br><sub>《每一秒初吻》：同一张长椅，春夏秋冬，一直坐到老</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/mv-sky.gif" alt="《把回忆拼好给你》：一镜到底，抬进天空换到海边" width="100%"><br><sub>《把回忆拼好给你》：一镜到底，从雪夜小镇抬进天空，落到海边</sub></td>
-<td align="center" width="50%"><img src="docs/mv-fireworks.gif" alt="《把回忆拼好给你》：烟花" width="100%"><br><sub>《把回忆拼好给你》：从屋里转到夜空，烟花炸成一颗心</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/mv-sky.gif</code></sub><br><sub>《把回忆拼好给你》：一镜到底，从雪夜小镇抬进天空，落到海边</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/mv-fireworks.gif</code></sub><br><sub>《把回忆拼好给你》：从屋里转到夜空，烟花炸成一颗心</sub></td>
 </tr>
 </table>
 
@@ -38,12 +38,12 @@
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/style-pixel.gif" alt="像素游戏风" width="100%"><br><sub><b>像素游戏风</b>：320×180 逐像素画、24 色调色板、抖动点阵、逐帧换画，歌词进游戏对话框</sub></td>
-<td align="center" width="50%"><img src="docs/style-collage.gif" alt="纸艺拼贴绘本" width="100%"><br><sub><b>纸艺拼贴</b>：每样东西是一张剪的、撕的纸片，报纸、牛皮纸、花纸各有纹理，薄棉纸当灯光，纸条贴歌词</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/style-pixel.gif</code></sub><br><sub><b>像素游戏风</b>：320×180 逐像素画、24 色调色板、抖动点阵、逐帧换画，歌词进游戏对话框</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/style-collage.gif</code></sub><br><sub><b>纸艺拼贴</b>：每样东西是一张剪的、撕的纸片，报纸、牛皮纸、花纸各有纹理，薄棉纸当灯光，纸条贴歌词</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/style-crayon.gif" alt="蜡笔手绘绘本" width="100%"><br><sub><b>蜡笔绘本</b>：p5.brush 的蜡笔笔触和排线，涂出线一点、露出纸纹，歌词按笔顺一笔笔写出来</sub></td>
-<td align="center" width="50%"><img src="docs/style-diorama.gif" alt="纸艺立体书" width="100%"><br><sub><b>纸艺立体书</b>：有厚度的纸片分层站开、互相投影，浅景深，暖光打在纸上，像拍定格动画</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/style-crayon.gif</code></sub><br><sub><b>蜡笔绘本</b>：p5.brush 的蜡笔笔触和排线，涂出线一点、露出纸纹，歌词按笔顺一笔笔写出来</sub></td>
+<td align="center" width="50%"><sub>示例 GIF 未随仓库发布，见本地 <code>docs/style-diorama.gif</code></sub><br><sub><b>纸艺立体书</b>：有厚度的纸片分层站开、互相投影，浅景深，暖光打在纸上，像拍定格动画</sub></td>
 </tr>
 </table>
 

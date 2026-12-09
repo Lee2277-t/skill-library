@@ -14,14 +14,14 @@
 街頭動作 / 台灣題材遊戲展示。這類專案適合用 `$gamestudio` 拆解角色、關卡節奏、操作手感、任務流程與商店上架檢查。
 
 - [Google Play 體驗](https://play.google.com/store/apps/details?id=com.dreamgame.taiwanjusticestreet&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/taiwan-justice-street/gameplay.mp4)
+- Gameplay video（示例素材未随仓库发布，见本地 `assets/showcase/taiwan-justice-street/gameplay.mp4`）
 
 ### Sequence Decipher
 
 科幻戰鬥 / 自動戰鬥 / 角色養成展示。這類專案適合用 `$gamestudio` 規劃戰鬥迴圈、角色面板、任務系統、晶片背包、數值回饋與長期 Phase 交接。
 
 - [Google Play 體驗](https://play.google.com/store/apps/details?id=com.guangyuspace.sequencedecipher&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/sequence-decipher/gameplay.mp4)
+- Gameplay video（示例素材未随仓库发布，见本地 `assets/showcase/sequence-decipher/gameplay.mp4`）
 
 <p>
   <img src="assets/showcase/sequence-decipher/battle-start.webp" width="170" alt="Sequence Decipher battle start">
@@ -36,7 +36,7 @@
 休閒彈珠 / 投籃 / 多語系 UI 展示。這類專案適合用 `$gamestudio` 規劃核心循環、商店升級、寵物技能、設定頁、多語系、行動裝置版面與 QA 檢查。
 
 - [Google Play 體驗](https://play.google.com/store/apps/details?id=com.bearball.bonushoops&pcampaignid=web_share)
-- [Gameplay video](assets/showcase/bonus-hoops/gameplay.mp4)
+- Gameplay video（示例素材未随仓库发布，见本地 `assets/showcase/bonus-hoops/gameplay.mp4`）
 
 <p>
   <img src="assets/showcase/bonus-hoops/shop.webp" width="210" alt="Bonus Hoops shop">
