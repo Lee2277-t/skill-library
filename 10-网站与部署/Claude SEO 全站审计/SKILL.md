@@ -45,9 +45,9 @@ when-not-to-use: 只是入口，不出报告；取数脚本需联网 setup 装�
 上游正文里的调用形式是 `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run <script.py>`。在本库里 `${CLAUDE_PLUGIN_ROOT}` 不存在，把它替换成本目录的绝对路径，并把运行时数据目录指到本目录下的 `.runtime`：
 
 ```bash
-export CLAUDE_SEO_DATA_DIR="D:/workspace/skill/10-网站与部署/Claude SEO 全站审计/.runtime"
-bash "D:/workspace/skill/10-网站与部署/Claude SEO 全站审计/scripts/claude-seo" setup --skip-browser
-bash "D:/workspace/skill/10-网站与部署/Claude SEO 全站审计/scripts/claude-seo" run parse_html.py --help
+export CLAUDE_SEO_DATA_DIR="<skill-dir>/.runtime"
+bash "<skill-dir>/scripts/claude-seo" setup --skip-browser
+bash "<skill-dir>/scripts/claude-seo" run parse_html.py --help
 ```
 
 `setup` 会在 `.runtime` 下建虚拟环境并按 `requirements.txt` 安装 bs4、lxml、requests、trafilatura、matplotlib、weasyprint、google-ads、playwright 等包；不想要浏览器渲染就带 `--skip-browser`。**这一步需要联网、体积大，本机尚未执行**，所以取数类脚本目前跑不起来。判断标准、报告结构和检查清单都在 Markdown 里，不装依赖也能直接用。
