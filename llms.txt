@@ -1,0 +1,8 @@
+# skill-library
+
+> Public collection of 100+ curated local agent skill directories (`SKILL.md`) organized by domain category (office docs, mini-programs, auditing, web tools, translation, media, dev workflows). Third-party skills retain their original licenses — see `THIRD_PARTY_NOTICES.md`.
+
+## Recommended Consumption
+
+- Search on demand via MCP instead of stuffing everything into system prompts: https://github.com/Lee2277-t/skill-index
+- Health & link audit: https://github.com/Lee2277-t/skill-library-health
